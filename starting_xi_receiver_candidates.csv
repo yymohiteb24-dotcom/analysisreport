@@ -1,0 +1,561 @@
+team,passer,receiver,distance,period,minute,start_x,start_y,end_x,end_y
+Netherlands,Tijjani Reijnders,Bart Verbruggen,4.6,"{'value': 1, 'displayName': 'FirstHalf'}",0,50.2,49.8,25.1,49.0
+Netherlands,Frenkie de Jong,Jan Paul van Hecke,4.39,"{'value': 1, 'displayName': 'FirstHalf'}",0,53.6,30.4,45.1,14.2
+Japan,Kaishu Sano,Ayase Ueda,0.36,"{'value': 1, 'displayName': 'FirstHalf'}",0,45.0,52.3,55.5,54.0
+Netherlands,Denzel Dumfries,Crysencio Summerville,4.11,"{'value': 1, 'displayName': 'FirstHalf'}",0,18.4,23.5,40.7,26.2
+Netherlands,Crysencio Summerville,Cody Gakpo,6.97,"{'value': 1, 'displayName': 'FirstHalf'}",0,38.2,44.7,54.7,78.0
+Netherlands,Cody Gakpo,Virgil van Dijk,1.97,"{'value': 1, 'displayName': 'FirstHalf'}",0,58.0,92.1,39.3,76.6
+Netherlands,Virgil van Dijk,Cody Gakpo,3.36,"{'value': 1, 'displayName': 'FirstHalf'}",0,53.0,70.9,64.2,94.6
+Netherlands,Cody Gakpo,Micky van de Ven,1.06,"{'value': 1, 'displayName': 'FirstHalf'}",1,61.3,96.3,43.8,90.0
+Netherlands,Micky van de Ven,Virgil van Dijk,3.42,"{'value': 1, 'displayName': 'FirstHalf'}",1,44.5,89.2,34.0,64.8
+Netherlands,Virgil van Dijk,Bart Verbruggen,5.35,"{'value': 1, 'displayName': 'FirstHalf'}",1,30.8,66.0,12.1,39.6
+Netherlands,Virgil van Dijk,Jan Paul van Hecke,0.42,"{'value': 1, 'displayName': 'FirstHalf'}",1,31.0,62.8,30.5,39.0
+Netherlands,Jan Paul van Hecke,Virgil van Dijk,3.11,"{'value': 1, 'displayName': 'FirstHalf'}",1,30.2,39.3,32.6,62.5
+Netherlands,Frenkie de Jong,Jan Paul van Hecke,1.43,"{'value': 1, 'displayName': 'FirstHalf'}",1,57.4,71.8,47.4,42.6
+Netherlands,Jan Paul van Hecke,Denzel Dumfries,2.72,"{'value': 1, 'displayName': 'FirstHalf'}",1,47.7,41.2,53.7,11.2
+Netherlands,Jan Paul van Hecke,Tijjani Reijnders,1.6,"{'value': 1, 'displayName': 'FirstHalf'}",1,54.3,44.2,73.4,95.5
+Netherlands,Cody Gakpo,Frenkie de Jong,3.06,"{'value': 1, 'displayName': 'FirstHalf'}",2,76.3,83.4,65.0,70.5
+Netherlands,Frenkie de Jong,Micky van de Ven,0.0,"{'value': 1, 'displayName': 'FirstHalf'}",2,68.0,71.1,67.3,87.4
+Netherlands,Micky van de Ven,Tijjani Reijnders,0.5,"{'value': 1, 'displayName': 'FirstHalf'}",2,67.3,87.4,73.8,94.2
+Netherlands,Tijjani Reijnders,Frenkie de Jong,6.94,"{'value': 1, 'displayName': 'FirstHalf'}",2,73.4,93.9,63.9,81.1
+Netherlands,Frenkie de Jong,Jan Paul van Hecke,0.3,"{'value': 1, 'displayName': 'FirstHalf'}",2,65.7,74.4,61.5,49.0
+Netherlands,Jan Paul van Hecke,Denzel Dumfries,3.01,"{'value': 1, 'displayName': 'FirstHalf'}",2,61.2,49.0,61.5,23.1
+Netherlands,Denzel Dumfries,Crysencio Summerville,1.9,"{'value': 1, 'displayName': 'FirstHalf'}",2,61.7,20.1,69.4,7.3
+Netherlands,Crysencio Summerville,Jan Paul van Hecke,3.04,"{'value': 1, 'displayName': 'FirstHalf'}",2,67.5,7.3,55.8,22.6
+Netherlands,Jan Paul van Hecke,Crysencio Summerville,2.14,"{'value': 1, 'displayName': 'FirstHalf'}",2,55.3,25.6,61.8,10.6
+Netherlands,Crysencio Summerville,Jan Paul van Hecke,2.41,"{'value': 1, 'displayName': 'FirstHalf'}",2,61.4,12.7,46.9,21.7
+Netherlands,Tijjani Reijnders,Frenkie de Jong,2.82,"{'value': 1, 'displayName': 'FirstHalf'}",3,55.8,100.0,58.5,85.3
+Netherlands,Frenkie de Jong,Micky van de Ven,1.5,"{'value': 1, 'displayName': 'FirstHalf'}",3,59.3,82.6,58.0,95.2
+Netherlands,Micky van de Ven,Virgil van Dijk,4.22,"{'value': 1, 'displayName': 'FirstHalf'}",3,57.1,94.0,44.2,60.4
+Netherlands,Virgil van Dijk,Denzel Dumfries,0.22,"{'value': 1, 'displayName': 'FirstHalf'}",3,42.6,64.3,45.9,20.5
+Netherlands,Denzel Dumfries,Jan Paul van Hecke,1.73,"{'value': 1, 'displayName': 'FirstHalf'}",3,46.1,20.4,39.1,36.1
+Netherlands,Frenkie de Jong,Crysencio Summerville,4.44,"{'value': 1, 'displayName': 'FirstHalf'}",4,55.7,25.0,62.0,3.7
+Netherlands,Ryan Gravenberch,Donyell Malen,0.0,"{'value': 1, 'displayName': 'FirstHalf'}",4,76.2,21.4,75.7,37.3
+Japan,Shogo Taniguchi,Zion Suzuki,3.47,"{'value': 1, 'displayName': 'FirstHalf'}",4,5.3,60.0,5.0,48.6
+Netherlands,Jan Paul van Hecke,Bart Verbruggen,0.0,"{'value': 1, 'displayName': 'FirstHalf'}",4,28.8,30.0,10.0,32.8
+Netherlands,Virgil van Dijk,Denzel Dumfries,0.1,"{'value': 1, 'displayName': 'FirstHalf'}",4,30.4,59.5,35.8,12.4
+Netherlands,Denzel Dumfries,Jan Paul van Hecke,3.9,"{'value': 1, 'displayName': 'FirstHalf'}",4,35.8,12.3,31.9,35.5
+Netherlands,Virgil van Dijk,Denzel Dumfries,0.4,"{'value': 1, 'displayName': 'FirstHalf'}",4,35.9,57.3,37.3,9.3
+Netherlands,Denzel Dumfries,Crysencio Summerville,0.45,"{'value': 1, 'displayName': 'FirstHalf'}",5,36.9,9.3,57.4,6.3
+Japan,Keito Nakamura,Ayase Ueda,5.96,"{'value': 1, 'displayName': 'FirstHalf'}",5,41.7,96.6,52.1,65.4
+Japan,Ayase Ueda,Daichi Kamada,5.61,"{'value': 1, 'displayName': 'FirstHalf'}",5,55.5,70.3,67.0,90.7
+Japan,Daichi Kamada,Keito Nakamura,2.27,"{'value': 1, 'displayName': 'FirstHalf'}",5,71.3,87.1,81.2,95.1
+Japan,Tsuyoshi Watanabe,Ayase Ueda,4.1,"{'value': 1, 'displayName': 'FirstHalf'}",7,34.6,0.0,49.5,25.3
+Japan,Daichi Kamada,Hiroki Ito,3.91,"{'value': 1, 'displayName': 'FirstHalf'}",7,60.3,63.1,55.1,84.9
+Japan,Hiroki Ito,Daizen Maeda,7.35,"{'value': 1, 'displayName': 'FirstHalf'}",7,54.9,88.8,88.7,84.9
+Japan,Shogo Taniguchi,Keito Nakamura,5.1,"{'value': 1, 'displayName': 'FirstHalf'}",7,55.7,69.4,74.0,92.7
+Japan,Keito Nakamura,Hiroki Ito,0.28,"{'value': 1, 'displayName': 'FirstHalf'}",7,77.8,96.1,67.8,95.5
+Japan,Hiroki Ito,Daichi Kamada,0.0,"{'value': 1, 'displayName': 'FirstHalf'}",7,67.6,95.7,67.1,79.3
+Netherlands,Virgil van Dijk,Bart Verbruggen,7.92,"{'value': 1, 'displayName': 'FirstHalf'}",8,5.0,61.0,4.7,52.0
+Netherlands,Bart Verbruggen,Cody Gakpo,1.1,"{'value': 1, 'displayName': 'FirstHalf'}",8,10.5,46.6,66.0,76.8
+Netherlands,Virgil van Dijk,Micky van de Ven,2.1,"{'value': 1, 'displayName': 'FirstHalf'}",8,42.8,69.9,44.7,85.6
+Netherlands,Micky van de Ven,Virgil van Dijk,5.06,"{'value': 1, 'displayName': 'FirstHalf'}",8,44.8,87.7,39.0,71.2
+Netherlands,Virgil van Dijk,Frenkie de Jong,6.98,"{'value': 1, 'displayName': 'FirstHalf'}",8,34.6,68.7,45.5,54.1
+Netherlands,Frenkie de Jong,Denzel Dumfries,0.78,"{'value': 1, 'displayName': 'FirstHalf'}",8,39.6,45.0,43.1,16.3
+Netherlands,Denzel Dumfries,Jan Paul van Hecke,2.73,"{'value': 1, 'displayName': 'FirstHalf'}",8,42.6,16.9,35.5,35.2
+Netherlands,Frenkie de Jong,Virgil van Dijk,1.88,"{'value': 1, 'displayName': 'FirstHalf'}",9,48.5,47.8,47.0,68.2
+Netherlands,Virgil van Dijk,Micky van de Ven,2.1,"{'value': 1, 'displayName': 'FirstHalf'}",9,45.3,69.0,51.1,89.8
+Netherlands,Micky van de Ven,Virgil van Dijk,7.07,"{'value': 1, 'displayName': 'FirstHalf'}",9,53.2,89.8,45.9,69.4
+Netherlands,Crysencio Summerville,Jan Paul van Hecke,3.23,"{'value': 1, 'displayName': 'FirstHalf'}",9,66.1,18.6,55.0,30.4
+Netherlands,Jan Paul van Hecke,Virgil van Dijk,3.71,"{'value': 1, 'displayName': 'FirstHalf'}",9,54.6,54.3,51.3,75.1
+Netherlands,Virgil van Dijk,Denzel Dumfries,2.73,"{'value': 1, 'displayName': 'FirstHalf'}",9,49.6,71.8,45.9,27.7
+Netherlands,Denzel Dumfries,Jan Paul van Hecke,3.0,"{'value': 1, 'displayName': 'FirstHalf'}",9,47.0,25.2,40.5,41.2
+Netherlands,Jan Paul van Hecke,Virgil van Dijk,4.23,"{'value': 1, 'displayName': 'FirstHalf'}",9,38.7,43.6,38.0,70.0
+Japan,Shogo Taniguchi,Zion Suzuki,1.8,"{'value': 1, 'displayName': 'FirstHalf'}",10,5.1,62.1,4.0,52.5
+Japan,Hiroki Ito,Keito Nakamura,3.76,"{'value': 1, 'displayName': 'FirstHalf'}",10,21.3,81.3,33.5,92.2
+Japan,Keito Nakamura,Daichi Kamada,0.0,"{'value': 1, 'displayName': 'FirstHalf'}",10,31.9,88.8,30.6,82.2
+Japan,Ritsu Doan,Tsuyoshi Watanabe,0.22,"{'value': 1, 'displayName': 'FirstHalf'}",10,70.8,4.0,66.3,15.1
+Japan,Tsuyoshi Watanabe,Kaishu Sano,0.2,"{'value': 1, 'displayName': 'FirstHalf'}",10,66.2,15.3,67.2,26.8
+Japan,Kaishu Sano,Tsuyoshi Watanabe,3.02,"{'value': 1, 'displayName': 'FirstHalf'}",10,67.2,27.0,65.0,21.3
+Japan,Tsuyoshi Watanabe,Daichi Kamada,3.37,"{'value': 1, 'displayName': 'FirstHalf'}",11,66.7,23.8,63.5,55.0
+Japan,Daichi Kamada,Hiroki Ito,1.92,"{'value': 1, 'displayName': 'FirstHalf'}",11,64.2,58.3,70.5,88.6
+Japan,Hiroki Ito,Keito Nakamura,0.1,"{'value': 1, 'displayName': 'FirstHalf'}",11,72.0,89.8,78.4,94.8
+Japan,Keito Nakamura,Daichi Kamada,4.4,"{'value': 1, 'displayName': 'FirstHalf'}",11,78.4,94.9,69.2,87.3
+Japan,Keito Nakamura,Daichi Kamada,3.96,"{'value': 1, 'displayName': 'FirstHalf'}",11,90.8,85.0,79.3,84.4
+Japan,Kaishu Sano,Tsuyoshi Watanabe,2.6,"{'value': 1, 'displayName': 'FirstHalf'}",11,68.3,44.1,65.1,18.3
+Japan,Takefusa Kubo,Ritsu Doan,5.95,"{'value': 1, 'displayName': 'FirstHalf'}",11,77.2,7.3,79.3,2.1
+Japan,Shogo Taniguchi,Zion Suzuki,6.48,"{'value': 1, 'displayName': 'FirstHalf'}",11,35.2,37.6,9.4,54.1
+Japan,Zion Suzuki,Shogo Taniguchi,0.1,"{'value': 1, 'displayName': 'FirstHalf'}",11,10.4,47.7,21.7,59.7
+Japan,Daichi Kamada,Hiroki Ito,1.8,"{'value': 1, 'displayName': 'FirstHalf'}",12,43.7,65.8,57.4,92.5
+Japan,Hiroki Ito,Keito Nakamura,0.42,"{'value': 1, 'displayName': 'FirstHalf'}",12,59.2,92.5,71.8,94.3
+Japan,Keito Nakamura,Hiroki Ito,0.22,"{'value': 1, 'displayName': 'FirstHalf'}",12,71.5,94.0,63.0,91.8
+Japan,Daichi Kamada,Keito Nakamura,0.0,"{'value': 1, 'displayName': 'FirstHalf'}",12,64.9,75.6,72.6,96.0
+Japan,Tsuyoshi Watanabe,Zion Suzuki,4.84,"{'value': 1, 'displayName': 'FirstHalf'}",12,23.8,29.1,3.4,46.6
+Japan,Zion Suzuki,Kaishu Sano,4.75,"{'value': 1, 'displayName': 'FirstHalf'}",12,8.2,47.2,20.3,38.8
+Japan,Kaishu Sano,Daichi Kamada,3.41,"{'value': 1, 'displayName': 'FirstHalf'}",12,24.9,40.0,31.4,43.5
+Japan,Daichi Kamada,Kaishu Sano,5.73,"{'value': 1, 'displayName': 'FirstHalf'}",12,34.3,41.7,38.8,31.8
+Japan,Kaishu Sano,Shogo Taniguchi,0.0,"{'value': 1, 'displayName': 'FirstHalf'}",12,44.4,33.0,35.2,52.5
+Japan,Shogo Taniguchi,Kaishu Sano,1.62,"{'value': 1, 'displayName': 'FirstHalf'}",12,35.2,52.5,43.3,34.3
+Japan,Kaishu Sano,Tsuyoshi Watanabe,4.2,"{'value': 1, 'displayName': 'FirstHalf'}",12,43.9,32.8,45.1,14.1
+Japan,Tsuyoshi Watanabe,Kaishu Sano,3.8,"{'value': 1, 'displayName': 'FirstHalf'}",12,45.0,9.9,45.0,30.3
+Japan,Kaishu Sano,Hiroki Ito,1.51,"{'value': 1, 'displayName': 'FirstHalf'}",12,46.7,33.7,42.8,66.6
+Japan,Hiroki Ito,Daizen Maeda,2.01,"{'value': 1, 'displayName': 'FirstHalf'}",13,43.0,68.1,56.4,93.7
+Japan,Daizen Maeda,Hiroki Ito,0.0,"{'value': 1, 'displayName': 'FirstHalf'}",13,57.3,95.5,51.6,90.1
+Japan,Hiroki Ito,Daichi Kamada,0.3,"{'value': 1, 'displayName': 'FirstHalf'}",13,51.6,90.1,55.2,69.1
+Japan,Daichi Kamada,Takefusa Kubo,0.5,"{'value': 1, 'displayName': 'FirstHalf'}",13,80.5,81.0,88.9,90.3
+Japan,Keito Nakamura,Takefusa Kubo,2.09,"{'value': 1, 'displayName': 'FirstHalf'}",14,80.7,88.8,88.3,91.8
+Japan,Takefusa Kubo,Shogo Taniguchi,0.0,"{'value': 1, 'displayName': 'FirstHalf'}",14,88.9,89.8,97.7,73.8
+Netherlands,Jan Paul van Hecke,Virgil van Dijk,2.83,"{'value': 1, 'displayName': 'FirstHalf'}",15,44.6,52.3,44.0,67.2
+Netherlands,Virgil van Dijk,Jan Paul van Hecke,5.03,"{'value': 1, 'displayName': 'FirstHalf'}",15,45.5,64.8,44.6,46.8
+Netherlands,Jan Paul van Hecke,Virgil van Dijk,0.0,"{'value': 1, 'displayName': 'FirstHalf'}",15,49.3,45.0,48.5,67.8
+Netherlands,Virgil van Dijk,Micky van de Ven,0.0,"{'value': 1, 'displayName': 'FirstHalf'}",15,48.5,67.8,53.1,91.8
+Netherlands,Micky van de Ven,Cody Gakpo,0.42,"{'value': 1, 'displayName': 'FirstHalf'}",15,53.1,91.8,64.8,95.7
+Netherlands,Cody Gakpo,Virgil van Dijk,6.81,"{'value': 1, 'displayName': 'FirstHalf'}",15,65.1,96.0,37.8,78.6
+Netherlands,Virgil van Dijk,Frenkie de Jong,0.0,"{'value': 1, 'displayName': 'FirstHalf'}",15,39.4,68.7,53.6,53.7
+Netherlands,Frenkie de Jong,Jan Paul van Hecke,0.1,"{'value': 1, 'displayName': 'FirstHalf'}",15,53.6,53.7,43.9,51.1
+Netherlands,Jan Paul van Hecke,Virgil van Dijk,0.0,"{'value': 1, 'displayName': 'FirstHalf'}",15,43.9,51.0,41.2,72.7
+Netherlands,Virgil van Dijk,Micky van de Ven,4.1,"{'value': 1, 'displayName': 'FirstHalf'}",15,41.2,72.7,44.1,98.5
+Netherlands,Micky van de Ven,Virgil van Dijk,7.32,"{'value': 1, 'displayName': 'FirstHalf'}",15,55.5,100.0,37.5,77.1
+Netherlands,Virgil van Dijk,Jan Paul van Hecke,6.59,"{'value': 1, 'displayName': 'FirstHalf'}",15,35.7,70.0,34.4,41.8
+Netherlands,Frenkie de Jong,Micky van de Ven,4.58,"{'value': 1, 'displayName': 'FirstHalf'}",15,54.6,72.9,60.4,95.5
+Netherlands,Micky van de Ven,Frenkie de Jong,2.16,"{'value': 1, 'displayName': 'FirstHalf'}",15,64.1,92.8,56.8,79.3
+Netherlands,Frenkie de Jong,Ryan Gravenberch,0.0,"{'value': 1, 'displayName': 'FirstHalf'}",15,55.0,80.5,59.6,69.3
+Netherlands,Crysencio Summerville,Jan Paul van Hecke,0.91,"{'value': 1, 'displayName': 'FirstHalf'}",16,87.8,0.0,64.5,13.2
+Netherlands,Jan Paul van Hecke,Virgil van Dijk,4.46,"{'value': 1, 'displayName': 'FirstHalf'}",16,64.4,14.1,59.3,56.4
+Netherlands,Virgil van Dijk,Frenkie de Jong,0.32,"{'value': 1, 'displayName': 'FirstHalf'}",16,60.0,52.0,63.7,61.2
+Netherlands,Frenkie de Jong,Virgil van Dijk,2.61,"{'value': 1, 'displayName': 'FirstHalf'}",16,63.8,60.9,60.5,52.5
+Netherlands,Virgil van Dijk,Crysencio Summerville,1.78,"{'value': 1, 'displayName': 'FirstHalf'}",16,60.3,49.9,67.1,9.4
+Netherlands,Crysencio Summerville,Jan Paul van Hecke,1.84,"{'value': 1, 'displayName': 'FirstHalf'}",16,66.0,10.8,53.4,28.5
+Netherlands,Jan Paul van Hecke,Virgil van Dijk,1.75,"{'value': 1, 'displayName': 'FirstHalf'}",16,53.0,30.3,52.3,57.6
+Netherlands,Virgil van Dijk,Tijjani Reijnders,0.0,"{'value': 1, 'displayName': 'FirstHalf'}",16,50.7,58.3,60.9,62.7
+Netherlands,Tijjani Reijnders,Virgil van Dijk,4.19,"{'value': 1, 'displayName': 'FirstHalf'}",16,60.9,62.7,51.2,58.5
+Netherlands,Virgil van Dijk,Jan Paul van Hecke,0.36,"{'value': 1, 'displayName': 'FirstHalf'}",16,48.0,55.8,46.0,43.3
+Netherlands,Jan Paul van Hecke,Virgil van Dijk,5.4,"{'value': 1, 'displayName': 'FirstHalf'}",16,45.8,43.6,46.3,64.0
+Netherlands,Virgil van Dijk,Micky van de Ven,5.47,"{'value': 1, 'displayName': 'FirstHalf'}",16,46.4,69.4,50.9,88.8
+Netherlands,Micky van de Ven,Virgil van Dijk,0.41,"{'value': 1, 'displayName': 'FirstHalf'}",16,47.4,84.6,37.8,74.1
+Netherlands,Virgil van Dijk,Frenkie de Jong,4.82,"{'value': 1, 'displayName': 'FirstHalf'}",17,34.9,67.0,43.7,55.0
+Japan,Takefusa Kubo,Ritsu Doan,0.14,"{'value': 1, 'displayName': 'FirstHalf'}",17,14.9,15.7,45.5,2.5
+Japan,Ritsu Doan,Tsuyoshi Watanabe,5.6,"{'value': 1, 'displayName': 'FirstHalf'}",17,50.4,0.0,36.8,4.9
+Japan,Tsuyoshi Watanabe,Shogo Taniguchi,1.88,"{'value': 1, 'displayName': 'FirstHalf'}",17,36.9,10.5,26.2,44.8
+Japan,Shogo Taniguchi,Hiroki Ito,6.85,"{'value': 1, 'displayName': 'FirstHalf'}",17,27.0,46.5,33.5,73.5
+Japan,Hiroki Ito,Keito Nakamura,0.2,"{'value': 1, 'displayName': 'FirstHalf'}",17,42.4,75.3,47.2,91.9
+Japan,Keito Nakamura,Hiroki Ito,0.0,"{'value': 1, 'displayName': 'FirstHalf'}",17,47.2,92.1,37.3,79.2
+Japan,Hiroki Ito,Shogo Taniguchi,7.28,"{'value': 1, 'displayName': 'FirstHalf'}",17,37.3,79.2,33.8,44.2
+Japan,Daichi Kamada,Shogo Taniguchi,2.84,"{'value': 1, 'displayName': 'FirstHalf'}",18,48.1,56.8,46.0,35.2
+Japan,Shogo Taniguchi,Ritsu Doan,1.65,"{'value': 1, 'displayName': 'FirstHalf'}",18,46.5,32.4,61.8,2.4
+Netherlands,Ryan Gravenberch,Donyell Malen,7.69,"{'value': 1, 'displayName': 'FirstHalf'}",18,41.9,64.6,57.5,75.3
+Netherlands,Jan Paul van Hecke,Denzel Dumfries,4.98,"{'value': 1, 'displayName': 'FirstHalf'}",18,62.3,50.9,67.4,25.8
+Netherlands,Denzel Dumfries,Frenkie de Jong,0.0,"{'value': 1, 'displayName': 'FirstHalf'}",18,70.5,21.9,64.3,37.3
+Netherlands,Jan Paul van Hecke,Micky van de Ven,2.8,"{'value': 1, 'displayName': 'FirstHalf'}",18,68.3,64.9,62.1,73.3
+Netherlands,Micky van de Ven,Jan Paul van Hecke,6.09,"{'value': 1, 'displayName': 'FirstHalf'}",18,62.2,70.5,58.2,40.5
+Netherlands,Frenkie de Jong,Tijjani Reijnders,0.72,"{'value': 1, 'displayName': 'FirstHalf'}",18,65.2,48.9,69.4,62.8
+Netherlands,Tijjani Reijnders,Jan Paul van Hecke,1.26,"{'value': 1, 'displayName': 'FirstHalf'}",18,69.0,62.2,56.2,36.1
+Netherlands,Jan Paul van Hecke,Tijjani Reijnders,2.6,"{'value': 1, 'displayName': 'FirstHalf'}",19,55.8,34.9,64.1,60.1
+Netherlands,Cody Gakpo,Frenkie de Jong,1.02,"{'value': 1, 'displayName': 'FirstHalf'}",19,73.0,87.9,63.0,73.2
+Netherlands,Frenkie de Jong,Tijjani Reijnders,0.89,"{'value': 1, 'displayName': 'FirstHalf'}",19,62.0,73.0,67.5,60.4
+Netherlands,Tijjani Reijnders,Ryan Gravenberch,4.84,"{'value': 1, 'displayName': 'FirstHalf'}",19,66.7,60.0,75.0,63.3
+Netherlands,Ryan Gravenberch,Jan Paul van Hecke,0.4,"{'value': 1, 'displayName': 'FirstHalf'}",19,74.4,58.5,66.2,28.5
+Netherlands,Jan Paul van Hecke,Crysencio Summerville,0.0,"{'value': 1, 'displayName': 'FirstHalf'}",19,65.8,28.5,76.1,6.4
+Netherlands,Crysencio Summerville,Jan Paul van Hecke,2.77,"{'value': 1, 'displayName': 'FirstHalf'}",19,76.1,6.4,64.7,25.0
+Netherlands,Jan Paul van Hecke,Frenkie de Jong,3.06,"{'value': 1, 'displayName': 'FirstHalf'}",19,65.3,27.7,65.4,54.3
+Netherlands,Cody Gakpo,Micky van de Ven,0.0,"{'value': 1, 'displayName': 'FirstHalf'}",19,84.9,86.4,87.0,70.3
+Netherlands,Micky van de Ven,Tijjani Reijnders,7.45,"{'value': 1, 'displayName': 'FirstHalf'}",19,92.5,100.0,80.9,93.1
+Netherlands,Tijjani Reijnders,Micky van de Ven,0.71,"{'value': 1, 'displayName': 'FirstHalf'}",19,75.2,88.3,81.6,96.1
+Netherlands,Tijjani Reijnders,Frenkie de Jong,1.43,"{'value': 1, 'displayName': 'FirstHalf'}",19,71.2,78.4,64.4,58.9
+Netherlands,Frenkie de Jong,Crysencio Summerville,0.81,"{'value': 1, 'displayName': 'FirstHalf'}",19,63.8,57.6,70.1,23.7
+Netherlands,Crysencio Summerville,Jan Paul van Hecke,0.51,"{'value': 1, 'displayName': 'FirstHalf'}",20,69.7,24.4,60.7,37.3
+Netherlands,Jan Paul van Hecke,Virgil van Dijk,1.22,"{'value': 1, 'displayName': 'FirstHalf'}",20,61.2,37.2,60.2,70.9
+Netherlands,Virgil van Dijk,Micky van de Ven,1.08,"{'value': 1, 'displayName': 'FirstHalf'}",20,59.0,71.1,67.9,90.6
+Netherlands,Micky van de Ven,Cody Gakpo,2.2,"{'value': 1, 'displayName': 'FirstHalf'}",20,67.3,91.5,80.0,97.3
+Netherlands,Tijjani Reijnders,Jan Paul van Hecke,3.0,"{'value': 1, 'displayName': 'FirstHalf'}",20,70.4,77.1,65.1,48.4
+Netherlands,Jan Paul van Hecke,Frenkie de Jong,0.0,"{'value': 1, 'displayName': 'FirstHalf'}",20,62.5,46.9,67.5,53.2
+Netherlands,Frenkie de Jong,Jan Paul van Hecke,0.0,"{'value': 1, 'displayName': 'FirstHalf'}",20,67.5,53.2,64.1,49.2
+Netherlands,Jan Paul van Hecke,Virgil van Dijk,0.22,"{'value': 1, 'displayName': 'FirstHalf'}",20,64.1,49.2,66.6,76.2
+Netherlands,Cody Gakpo,Micky van de Ven,4.1,"{'value': 1, 'displayName': 'FirstHalf'}",20,79.5,86.8,70.4,86.7
+Netherlands,Micky van de Ven,Virgil van Dijk,1.8,"{'value': 1, 'displayName': 'FirstHalf'}",20,70.5,82.6,60.2,70.5
+Netherlands,Virgil van Dijk,Jan Paul van Hecke,2.44,"{'value': 1, 'displayName': 'FirstHalf'}",20,60.2,68.7,59.1,33.3
+Netherlands,Jan Paul van Hecke,Crysencio Summerville,4.56,"{'value': 1, 'displayName': 'FirstHalf'}",20,58.3,31.0,65.3,6.4
+Netherlands,Frenkie de Jong,Virgil van Dijk,5.39,"{'value': 1, 'displayName': 'FirstHalf'}",20,52.4,33.7,57.3,55.3
+Netherlands,Virgil van Dijk,Tijjani Reijnders,2.75,"{'value': 1, 'displayName': 'FirstHalf'}",20,59.3,60.3,67.2,64.3
+Netherlands,Tijjani Reijnders,Micky van de Ven,4.52,"{'value': 1, 'displayName': 'FirstHalf'}",20,64.6,65.2,64.4,84.6
+Netherlands,Micky van de Ven,Cody Gakpo,0.0,"{'value': 1, 'displayName': 'FirstHalf'}",20,63.0,88.9,75.3,96.7
+Netherlands,Cody Gakpo,Micky van de Ven,4.21,"{'value': 1, 'displayName': 'FirstHalf'}",21,75.3,96.7,62.2,87.7
+Netherlands,Micky van de Ven,Virgil van Dijk,2.28,"{'value': 1, 'displayName': 'FirstHalf'}",21,65.9,89.7,59.0,71.4
+Netherlands,Jan Paul van Hecke,Tijjani Reijnders,0.2,"{'value': 1, 'displayName': 'FirstHalf'}",21,65.8,44.8,73.9,58.6
+Netherlands,Micky van de Ven,Bart Verbruggen,4.56,"{'value': 1, 'displayName': 'FirstHalf'}",21,51.0,96.1,25.2,70.9
+Netherlands,Bart Verbruggen,Jan Paul van Hecke,6.31,"{'value': 1, 'displayName': 'FirstHalf'}",21,21.6,68.1,29.8,47.2
+Netherlands,Jan Paul van Hecke,Virgil van Dijk,2.06,"{'value': 1, 'displayName': 'FirstHalf'}",21,36.1,46.8,42.6,76.0
+Netherlands,Virgil van Dijk,Cody Gakpo,3.71,"{'value': 1, 'displayName': 'FirstHalf'}",21,43.9,74.4,66.9,98.1
+Japan,Ritsu Doan,Takefusa Kubo,0.1,"{'value': 1, 'displayName': 'FirstHalf'}",21,37.3,6.9,33.0,3.1
+Japan,Daichi Kamada,Hiroki Ito,1.3,"{'value': 1, 'displayName': 'FirstHalf'}",21,43.1,66.0,54.2,95.5
+Japan,Hiroki Ito,Keito Nakamura,5.87,"{'value': 1, 'displayName': 'FirstHalf'}",21,55.5,95.5,60.6,85.5
+Japan,Daichi Kamada,Shogo Taniguchi,5.55,"{'value': 1, 'displayName': 'FirstHalf'}",22,57.0,61.5,53.3,40.0
+Japan,Shogo Taniguchi,Tsuyoshi Watanabe,1.39,"{'value': 1, 'displayName': 'FirstHalf'}",22,54.6,34.6,56.3,7.5
+Japan,Tsuyoshi Watanabe,Ritsu Doan,0.0,"{'value': 1, 'displayName': 'FirstHalf'}",22,57.0,6.3,68.6,2.5
+Japan,Ritsu Doan,Ayase Ueda,0.2,"{'value': 1, 'displayName': 'FirstHalf'}",25,84.2,0.0,86.8,17.1
+Japan,Ayase Ueda,Ritsu Doan,1.9,"{'value': 1, 'displayName': 'FirstHalf'}",25,87.0,17.1,86.2,3.4
+Japan,Ritsu Doan,Kaishu Sano,0.0,"{'value': 1, 'displayName': 'FirstHalf'}",25,88.0,4.0,89.7,11.7
+Netherlands,Cody Gakpo,Donyell Malen,2.79,"{'value': 1, 'displayName': 'FirstHalf'}",25,36.1,94.9,40.0,86.7
+Japan,Ritsu Doan,Tsuyoshi Watanabe,5.2,"{'value': 1, 'displayName': 'FirstHalf'}",26,52.6,0.0,40.0,3.0
+Japan,Hiroki Ito,Keito Nakamura,0.0,"{'value': 1, 'displayName': 'FirstHalf'}",26,34.7,67.9,55.1,93.7
+Japan,Daizen Maeda,Daichi Kamada,0.0,"{'value': 1, 'displayName': 'FirstHalf'}",26,91.2,85.8,77.7,71.4
+Japan,Daichi Kamada,Shogo Taniguchi,2.96,"{'value': 1, 'displayName': 'FirstHalf'}",26,61.9,48.0,53.1,36.3
+Japan,Shogo Taniguchi,Ritsu Doan,6.36,"{'value': 1, 'displayName': 'FirstHalf'}",26,53.7,33.4,69.1,3.4
+Japan,Ritsu Doan,Tsuyoshi Watanabe,0.0,"{'value': 1, 'displayName': 'FirstHalf'}",26,75.2,5.2,67.5,5.2
+Japan,Tsuyoshi Watanabe,Kaishu Sano,4.52,"{'value': 1, 'displayName': 'FirstHalf'}",26,67.5,5.2,67.2,24.6
+Japan,Kaishu Sano,Daichi Kamada,0.2,"{'value': 1, 'displayName': 'FirstHalf'}",26,67.6,29.1,64.4,50.5
+Japan,Daichi Kamada,Hiroki Ito,0.32,"{'value': 1, 'displayName': 'FirstHalf'}",27,64.6,50.5,64.6,81.6
+Japan,Keito Nakamura,Daichi Kamada,0.0,"{'value': 1, 'displayName': 'FirstHalf'}",27,81.1,82.5,72.3,81.1
+Japan,Daichi Kamada,Hiroki Ito,6.24,"{'value': 1, 'displayName': 'FirstHalf'}",27,72.3,81.1,87.1,91.3
+Japan,Kaishu Sano,Ritsu Doan,6.91,"{'value': 1, 'displayName': 'FirstHalf'}",27,68.1,34.8,77.3,5.5
+Japan,Ritsu Doan,Daizen Maeda,0.2,"{'value': 1, 'displayName': 'FirstHalf'}",27,76.1,12.3,88.4,44.4
+Japan,Daizen Maeda,Keito Nakamura,5.13,"{'value': 1, 'displayName': 'FirstHalf'}",27,88.2,44.4,86.6,45.3
+Japan,Keito Nakamura,Hiroki Ito,0.0,"{'value': 1, 'displayName': 'FirstHalf'}",27,84.8,50.1,77.4,71.4
+Netherlands,Virgil van Dijk,Bart Verbruggen,4.56,"{'value': 1, 'displayName': 'FirstHalf'}",27,5.0,57.0,2.6,49.3
+Japan,Shogo Taniguchi,Tsuyoshi Watanabe,0.28,"{'value': 1, 'displayName': 'FirstHalf'}",27,25.6,43.6,33.8,31.8
+Netherlands,Frenkie de Jong,Micky van de Ven,4.66,"{'value': 1, 'displayName': 'FirstHalf'}",28,53.4,68.8,60.1,90.3
+Netherlands,Micky van de Ven,Frenkie de Jong,1.12,"{'value': 1, 'displayName': 'FirstHalf'}",28,64.4,92.1,55.9,71.1
+Netherlands,Frenkie de Jong,Jan Paul van Hecke,7.94,"{'value': 1, 'displayName': 'FirstHalf'}",28,56.1,70.0,53.8,42.9
+Netherlands,Jan Paul van Hecke,Tijjani Reijnders,5.22,"{'value': 1, 'displayName': 'FirstHalf'}",28,61.6,44.4,69.7,66.4
+Netherlands,Tijjani Reijnders,Micky van de Ven,3.16,"{'value': 1, 'displayName': 'FirstHalf'}",28,72.5,70.8,65.2,83.8
+Netherlands,Micky van de Ven,Virgil van Dijk,3.41,"{'value': 1, 'displayName': 'FirstHalf'}",28,67.8,82.0,57.8,67.9
+Netherlands,Virgil van Dijk,Cody Gakpo,5.45,"{'value': 1, 'displayName': 'FirstHalf'}",28,65.7,63.3,82.1,93.3
+Netherlands,Cody Gakpo,Micky van de Ven,2.34,"{'value': 1, 'displayName': 'FirstHalf'}",28,79.6,83.2,71.7,89.7
+Netherlands,Micky van de Ven,Virgil van Dijk,0.22,"{'value': 1, 'displayName': 'FirstHalf'}",28,70.2,87.9,61.3,68.4
+Netherlands,Virgil van Dijk,Micky van de Ven,0.8,"{'value': 1, 'displayName': 'FirstHalf'}",28,61.2,68.2,65.6,91.9
+Netherlands,Micky van de Ven,Cody Gakpo,3.0,"{'value': 1, 'displayName': 'FirstHalf'}",28,65.6,92.7,80.8,95.7
+Netherlands,Frenkie de Jong,Jan Paul van Hecke,4.04,"{'value': 1, 'displayName': 'FirstHalf'}",28,70.2,70.9,61.8,46.9
+Netherlands,Jan Paul van Hecke,Crysencio Summerville,3.91,"{'value': 1, 'displayName': 'FirstHalf'}",28,62.4,42.9,72.7,18.1
+Netherlands,Crysencio Summerville,Jan Paul van Hecke,0.0,"{'value': 1, 'displayName': 'FirstHalf'}",28,72.6,27.6,62.4,34.3
+Netherlands,Crysencio Summerville,Denzel Dumfries,0.58,"{'value': 1, 'displayName': 'FirstHalf'}",29,64.5,23.2,79.0,7.3
+Netherlands,Denzel Dumfries,Crysencio Summerville,4.74,"{'value': 1, 'displayName': 'FirstHalf'}",29,78.5,7.6,69.0,17.4
+Netherlands,Crysencio Summerville,Jan Paul van Hecke,1.8,"{'value': 1, 'displayName': 'FirstHalf'}",29,72.5,14.2,63.7,32.8
+Netherlands,Frenkie de Jong,Cody Gakpo,5.5,"{'value': 1, 'displayName': 'FirstHalf'}",29,67.5,72.9,74.7,96.4
+Netherlands,Jan Paul van Hecke,Frenkie de Jong,2.0,"{'value': 1, 'displayName': 'FirstHalf'}",29,56.5,37.9,63.9,66.7
+Netherlands,Cody Gakpo,Denzel Dumfries,0.3,"{'value': 1, 'displayName': 'FirstHalf'}",29,72.4,76.9,97.7,32.5
+Japan,Shogo Taniguchi,Zion Suzuki,5.72,"{'value': 1, 'displayName': 'FirstHalf'}",30,5.0,63.0,4.8,46.3
+Netherlands,Jan Paul van Hecke,Tijjani Reijnders,0.0,"{'value': 1, 'displayName': 'FirstHalf'}",30,55.1,38.1,62.4,50.5
+Netherlands,Donyell Malen,Frenkie de Jong,2.77,"{'value': 1, 'displayName': 'FirstHalf'}",30,71.8,79.0,63.2,63.6
+Netherlands,Frenkie de Jong,Jan Paul van Hecke,0.5,"{'value': 1, 'displayName': 'FirstHalf'}",30,65.7,64.8,63.6,44.7
+Netherlands,Jan Paul van Hecke,Tijjani Reijnders,0.1,"{'value': 1, 'displayName': 'FirstHalf'}",30,64.0,45.0,71.8,58.6
+Netherlands,Frenkie de Jong,Jan Paul van Hecke,1.0,"{'value': 1, 'displayName': 'FirstHalf'}",30,62.1,63.4,59.5,35.2
+Netherlands,Jan Paul van Hecke,Crysencio Summerville,1.6,"{'value': 1, 'displayName': 'FirstHalf'}",30,58.5,35.1,80.3,6.7
+Netherlands,Crysencio Summerville,Denzel Dumfries,0.0,"{'value': 1, 'displayName': 'FirstHalf'}",30,78.7,6.6,65.3,11.1
+Netherlands,Denzel Dumfries,Jan Paul van Hecke,2.75,"{'value': 1, 'displayName': 'FirstHalf'}",30,65.3,11.1,58.1,36.7
+Netherlands,Jan Paul van Hecke,Virgil van Dijk,1.86,"{'value': 1, 'displayName': 'FirstHalf'}",30,60.7,37.6,63.5,66.0
+Netherlands,Virgil van Dijk,Micky van de Ven,0.1,"{'value': 1, 'displayName': 'FirstHalf'}",30,62.4,67.5,69.5,89.8
+Netherlands,Micky van de Ven,Cody Gakpo,1.0,"{'value': 1, 'displayName': 'FirstHalf'}",30,69.4,89.8,77.8,97.5
+Netherlands,Cody Gakpo,Micky van de Ven,0.0,"{'value': 1, 'displayName': 'FirstHalf'}",30,77.0,96.9,66.5,92.5
+Netherlands,Micky van de Ven,Virgil van Dijk,2.11,"{'value': 1, 'displayName': 'FirstHalf'}",30,66.5,92.5,57.4,74.8
+Netherlands,Virgil van Dijk,Frenkie de Jong,1.82,"{'value': 1, 'displayName': 'FirstHalf'}",30,58.5,73.0,64.2,50.1
+Netherlands,Frenkie de Jong,Denzel Dumfries,2.5,"{'value': 1, 'displayName': 'FirstHalf'}",31,63.9,48.3,68.3,13.9
+Netherlands,Denzel Dumfries,Jan Paul van Hecke,4.52,"{'value': 1, 'displayName': 'FirstHalf'}",31,68.2,11.4,54.5,37.3
+Netherlands,Jan Paul van Hecke,Virgil van Dijk,6.1,"{'value': 1, 'displayName': 'FirstHalf'}",31,58.8,38.7,61.9,62.7
+Netherlands,Virgil van Dijk,Ryan Gravenberch,4.7,"{'value': 1, 'displayName': 'FirstHalf'}",31,66.9,59.2,64.6,33.1
+Netherlands,Ryan Gravenberch,Virgil van Dijk,0.14,"{'value': 1, 'displayName': 'FirstHalf'}",31,68.3,36.0,67.3,59.4
+Netherlands,Micky van de Ven,Cody Gakpo,5.7,"{'value': 1, 'displayName': 'FirstHalf'}",31,60.9,94.5,70.9,85.0
+Netherlands,Tijjani Reijnders,Cody Gakpo,2.96,"{'value': 1, 'displayName': 'FirstHalf'}",31,76.0,76.6,82.9,89.7
+Netherlands,Frenkie de Jong,Jan Paul van Hecke,0.14,"{'value': 1, 'displayName': 'FirstHalf'}",32,73.9,60.4,64.7,42.0
+Netherlands,Jan Paul van Hecke,Denzel Dumfries,5.44,"{'value': 1, 'displayName': 'FirstHalf'}",32,64.6,42.1,71.5,24.0
+Netherlands,Denzel Dumfries,Crysencio Summerville,1.6,"{'value': 1, 'displayName': 'FirstHalf'}",32,66.4,25.9,75.1,11.4
+Netherlands,Crysencio Summerville,Jan Paul van Hecke,1.24,"{'value': 1, 'displayName': 'FirstHalf'}",32,75.2,13.0,66.9,27.9
+Netherlands,Jan Paul van Hecke,Virgil van Dijk,1.55,"{'value': 1, 'displayName': 'FirstHalf'}",32,67.2,29.1,67.2,61.9
+Netherlands,Cody Gakpo,Virgil van Dijk,1.86,"{'value': 1, 'displayName': 'FirstHalf'}",32,74.4,84.0,63.0,75.3
+Netherlands,Virgil van Dijk,Frenkie de Jong,1.28,"{'value': 1, 'displayName': 'FirstHalf'}",32,61.5,74.2,65.0,54.6
+Netherlands,Frenkie de Jong,Crysencio Summerville,2.16,"{'value': 1, 'displayName': 'FirstHalf'}",32,64.0,53.8,71.5,29.4
+Netherlands,Crysencio Summerville,Denzel Dumfries,6.14,"{'value': 1, 'displayName': 'FirstHalf'}",32,69.7,28.2,77.8,9.0
+Netherlands,Denzel Dumfries,Donyell Malen,0.2,"{'value': 1, 'displayName': 'FirstHalf'}",32,72.9,12.7,78.2,27.0
+Netherlands,Donyell Malen,Crysencio Summerville,5.9,"{'value': 1, 'displayName': 'FirstHalf'}",32,67.5,26.8,71.5,24.6
+Netherlands,Tijjani Reijnders,Donyell Malen,0.0,"{'value': 1, 'displayName': 'FirstHalf'}",33,99.5,0.5,92.6,45.4
+Netherlands,Tijjani Reijnders,Micky van de Ven,0.0,"{'value': 1, 'displayName': 'FirstHalf'}",33,92.1,7.6,91.7,34.6
+Japan,Shogo Taniguchi,Zion Suzuki,0.0,"{'value': 1, 'displayName': 'FirstHalf'}",34,5.0,61.9,4.1,49.2
+Japan,Zion Suzuki,Tsuyoshi Watanabe,1.9,"{'value': 1, 'displayName': 'FirstHalf'}",34,4.1,49.2,15.6,7.0
+Japan,Tsuyoshi Watanabe,Ayase Ueda,0.3,"{'value': 1, 'displayName': 'FirstHalf'}",34,16.2,5.2,44.6,31.2
+Netherlands,Frenkie de Jong,Denzel Dumfries,3.64,"{'value': 1, 'displayName': 'FirstHalf'}",34,53.6,53.8,59.5,20.2
+Netherlands,Denzel Dumfries,Jan Paul van Hecke,7.16,"{'value': 1, 'displayName': 'FirstHalf'}",34,62.9,18.9,49.2,37.2
+Netherlands,Jan Paul van Hecke,Virgil van Dijk,0.3,"{'value': 1, 'displayName': 'FirstHalf'}",34,53.1,43.2,56.3,67.5
+Netherlands,Tijjani Reijnders,Denzel Dumfries,0.22,"{'value': 1, 'displayName': 'FirstHalf'}",34,65.1,42.3,65.3,11.4
+Netherlands,Denzel Dumfries,Ryan Gravenberch,3.83,"{'value': 1, 'displayName': 'FirstHalf'}",34,65.2,11.2,56.7,30.1
+Netherlands,Ryan Gravenberch,Crysencio Summerville,3.96,"{'value': 1, 'displayName': 'FirstHalf'}",34,58.0,26.5,65.9,8.7
+Japan,Zion Suzuki,Ritsu Doan,0.0,"{'value': 1, 'displayName': 'FirstHalf'}",36,4.7,50.1,55.3,3.9
+Netherlands,Micky van de Ven,Cody Gakpo,0.0,"{'value': 1, 'displayName': 'FirstHalf'}",37,28.2,100.0,41.5,95.9
+Netherlands,Virgil van Dijk,Frenkie de Jong,0.51,"{'value': 1, 'displayName': 'FirstHalf'}",37,30.3,65.4,39.7,74.1
+Netherlands,Frenkie de Jong,Virgil van Dijk,4.49,"{'value': 1, 'displayName': 'FirstHalf'}",37,39.2,74.2,38.8,56.2
+Netherlands,Jan Paul van Hecke,Virgil van Dijk,0.0,"{'value': 1, 'displayName': 'FirstHalf'}",37,49.2,43.5,44.4,54.1
+Netherlands,Frenkie de Jong,Micky van de Ven,0.14,"{'value': 1, 'displayName': 'FirstHalf'}",37,60.2,83.1,56.2,94.0
+Netherlands,Micky van de Ven,Virgil van Dijk,4.21,"{'value': 1, 'displayName': 'FirstHalf'}",37,56.1,93.9,46.3,62.5
+Netherlands,Virgil van Dijk,Crysencio Summerville,5.85,"{'value': 1, 'displayName': 'FirstHalf'}",37,46.6,58.3,91.3,12.1
+Netherlands,Crysencio Summerville,Denzel Dumfries,0.0,"{'value': 1, 'displayName': 'FirstHalf'}",37,85.5,12.9,85.7,27.3
+Netherlands,Bart Verbruggen,Virgil van Dijk,4.85,"{'value': 1, 'displayName': 'FirstHalf'}",38,29.0,35.7,45.4,58.9
+Netherlands,Virgil van Dijk,Jan Paul van Hecke,2.92,"{'value': 1, 'displayName': 'FirstHalf'}",38,44.7,54.1,43.9,33.1
+Netherlands,Jan Paul van Hecke,Ryan Gravenberch,0.85,"{'value': 1, 'displayName': 'FirstHalf'}",38,46.8,32.8,63.7,8.4
+Netherlands,Ryan Gravenberch,Jan Paul van Hecke,1.5,"{'value': 1, 'displayName': 'FirstHalf'}",38,63.4,7.6,52.9,30.0
+Netherlands,Jan Paul van Hecke,Virgil van Dijk,5.61,"{'value': 1, 'displayName': 'FirstHalf'}",38,52.8,31.5,54.3,58.8
+Netherlands,Virgil van Dijk,Jan Paul van Hecke,0.98,"{'value': 1, 'displayName': 'FirstHalf'}",38,53.9,53.2,56.4,34.5
+Netherlands,Virgil van Dijk,Bart Verbruggen,3.76,"{'value': 1, 'displayName': 'FirstHalf'}",38,41.9,64.6,32.9,45.7
+Netherlands,Bart Verbruggen,Virgil van Dijk,0.71,"{'value': 1, 'displayName': 'FirstHalf'}",38,29.3,46.8,35.3,61.2
+Netherlands,Virgil van Dijk,Frenkie de Jong,0.91,"{'value': 1, 'displayName': 'FirstHalf'}",38,34.6,61.3,35.0,44.7
+Netherlands,Frenkie de Jong,Jan Paul van Hecke,0.0,"{'value': 1, 'displayName': 'FirstHalf'}",38,34.9,45.6,30.0,33.4
+Netherlands,Jan Paul van Hecke,Bart Verbruggen,0.0,"{'value': 1, 'displayName': 'FirstHalf'}",38,30.0,33.4,24.1,54.0
+Netherlands,Bart Verbruggen,Virgil van Dijk,1.5,"{'value': 1, 'displayName': 'FirstHalf'}",38,24.1,54.0,31.5,65.7
+Netherlands,Tijjani Reijnders,Denzel Dumfries,2.19,"{'value': 1, 'displayName': 'FirstHalf'}",38,43.5,53.7,45.4,15.4
+Netherlands,Jan Paul van Hecke,Frenkie de Jong,7.91,"{'value': 1, 'displayName': 'FirstHalf'}",39,44.2,45.7,54.0,44.1
+Netherlands,Frenkie de Jong,Virgil van Dijk,0.22,"{'value': 1, 'displayName': 'FirstHalf'}",39,56.5,51.6,45.3,73.0
+Netherlands,Virgil van Dijk,Micky van de Ven,0.3,"{'value': 1, 'displayName': 'FirstHalf'}",39,45.5,72.9,56.2,93.0
+Netherlands,Cody Gakpo,Micky van de Ven,0.0,"{'value': 1, 'displayName': 'FirstHalf'}",39,58.1,81.4,65.2,89.7
+Netherlands,Micky van de Ven,Virgil van Dijk,3.98,"{'value': 1, 'displayName': 'FirstHalf'}",39,65.2,89.7,46.1,83.1
+Netherlands,Virgil van Dijk,Frenkie de Jong,0.0,"{'value': 1, 'displayName': 'FirstHalf'}",39,44.9,79.3,54.9,56.2
+Netherlands,Denzel Dumfries,Jan Paul van Hecke,4.88,"{'value': 1, 'displayName': 'FirstHalf'}",39,78.5,0.0,61.7,12.0
+Netherlands,Jan Paul van Hecke,Virgil van Dijk,3.04,"{'value': 1, 'displayName': 'FirstHalf'}",39,60.8,16.8,61.0,55.2
+Netherlands,Virgil van Dijk,Jan Paul van Hecke,1.86,"{'value': 1, 'displayName': 'FirstHalf'}",39,63.9,56.1,62.4,33.7
+Netherlands,Jan Paul van Hecke,Crysencio Summerville,6.81,"{'value': 1, 'displayName': 'FirstHalf'}",39,60.9,34.8,72.2,7.6
+Netherlands,Crysencio Summerville,Denzel Dumfries,0.0,"{'value': 1, 'displayName': 'FirstHalf'}",39,71.8,14.4,80.8,2.2
+Netherlands,Denzel Dumfries,Crysencio Summerville,0.2,"{'value': 1, 'displayName': 'FirstHalf'}",39,80.8,2.2,69.7,8.8
+Netherlands,Crysencio Summerville,Jan Paul van Hecke,0.1,"{'value': 1, 'displayName': 'FirstHalf'}",39,69.7,9.0,67.4,28.2
+Netherlands,Jan Paul van Hecke,Virgil van Dijk,2.57,"{'value': 1, 'displayName': 'FirstHalf'}",39,67.4,28.3,65.3,60.9
+Netherlands,Virgil van Dijk,Jan Paul van Hecke,1.26,"{'value': 1, 'displayName': 'FirstHalf'}",40,67.8,60.3,65.2,39.4
+Netherlands,Jan Paul van Hecke,Denzel Dumfries,0.91,"{'value': 1, 'displayName': 'FirstHalf'}",40,66.4,39.0,81.2,4.9
+Netherlands,Denzel Dumfries,Jan Paul van Hecke,3.33,"{'value': 1, 'displayName': 'FirstHalf'}",40,80.3,4.8,64.5,23.7
+Netherlands,Jan Paul van Hecke,Virgil van Dijk,7.28,"{'value': 1, 'displayName': 'FirstHalf'}",40,66.7,26.2,66.9,58.5
+Netherlands,Virgil van Dijk,Cody Gakpo,1.21,"{'value': 1, 'displayName': 'FirstHalf'}",40,65.8,65.7,78.1,95.4
+Netherlands,Cody Gakpo,Tijjani Reijnders,6.06,"{'value': 1, 'displayName': 'FirstHalf'}",40,77.6,94.3,74.0,76.9
+Netherlands,Micky van de Ven,Virgil van Dijk,3.42,"{'value': 1, 'displayName': 'FirstHalf'}",40,75.2,94.5,60.8,86.7
+Netherlands,Virgil van Dijk,Tijjani Reijnders,2.1,"{'value': 1, 'displayName': 'FirstHalf'}",40,57.4,87.1,68.2,80.4
+Netherlands,Jan Paul van Hecke,Ryan Gravenberch,7.56,"{'value': 1, 'displayName': 'FirstHalf'}",40,62.3,46.0,69.0,24.6
+Netherlands,Ryan Gravenberch,Jan Paul van Hecke,1.56,"{'value': 1, 'displayName': 'FirstHalf'}",40,66.7,31.8,55.8,36.6
+Netherlands,Jan Paul van Hecke,Frenkie de Jong,0.1,"{'value': 1, 'displayName': 'FirstHalf'}",40,56.8,35.4,64.6,37.9
+Netherlands,Frenkie de Jong,Jan Paul van Hecke,0.0,"{'value': 1, 'displayName': 'FirstHalf'}",40,64.6,37.8,53.2,36.9
+Netherlands,Jan Paul van Hecke,Virgil van Dijk,4.53,"{'value': 1, 'displayName': 'FirstHalf'}",40,53.2,36.9,54.9,63.6
+Japan,Kaishu Sano,Daizen Maeda,1.4,"{'value': 1, 'displayName': 'FirstHalf'}",40,39.6,53.5,62.0,70.9
+Netherlands,Virgil van Dijk,Bart Verbruggen,6.55,"{'value': 1, 'displayName': 'FirstHalf'}",41,4.8,61.6,3.0,49.9
+Japan,Shogo Taniguchi,Zion Suzuki,1.04,"{'value': 1, 'displayName': 'FirstHalf'}",41,34.8,29.8,8.4,47.1
+Japan,Zion Suzuki,Daichi Kamada,3.61,"{'value': 1, 'displayName': 'FirstHalf'}",41,8.1,48.1,26.7,56.7
+Japan,Daichi Kamada,Shogo Taniguchi,7.13,"{'value': 1, 'displayName': 'FirstHalf'}",41,27.6,53.2,27.4,35.2
+Japan,Shogo Taniguchi,Daichi Kamada,6.95,"{'value': 1, 'displayName': 'FirstHalf'}",41,34.0,37.9,35.7,60.1
+Japan,Daichi Kamada,Kaishu Sano,0.0,"{'value': 1, 'displayName': 'FirstHalf'}",41,41.0,64.6,48.4,57.9
+Japan,Kaishu Sano,Daichi Kamada,3.41,"{'value': 1, 'displayName': 'FirstHalf'}",41,48.4,57.9,40.3,65.2
+Japan,Daichi Kamada,Hiroki Ito,1.75,"{'value': 1, 'displayName': 'FirstHalf'}",41,43.7,65.4,45.1,90.0
+Japan,Daichi Kamada,Shogo Taniguchi,5.63,"{'value': 1, 'displayName': 'FirstHalf'}",42,47.0,52.5,49.2,27.7
+Japan,Shogo Taniguchi,Ritsu Doan,0.78,"{'value': 1, 'displayName': 'FirstHalf'}",42,64.6,17.7,71.1,3.1
+Japan,Ritsu Doan,Shogo Taniguchi,1.92,"{'value': 1, 'displayName': 'FirstHalf'}",42,70.5,3.6,54.5,25.2
+Japan,Shogo Taniguchi,Daichi Kamada,2.1,"{'value': 1, 'displayName': 'FirstHalf'}",42,54.8,27.1,55.7,44.4
+Japan,Daichi Kamada,Shogo Taniguchi,3.52,"{'value': 1, 'displayName': 'FirstHalf'}",42,55.7,42.3,61.7,28.5
+Japan,Shogo Taniguchi,Daichi Kamada,2.21,"{'value': 1, 'displayName': 'FirstHalf'}",42,65.1,29.4,63.0,42.4
+Japan,Daichi Kamada,Shogo Taniguchi,0.98,"{'value': 1, 'displayName': 'FirstHalf'}",42,63.7,44.5,63.1,28.8
+Japan,Shogo Taniguchi,Ritsu Doan,5.54,"{'value': 1, 'displayName': 'FirstHalf'}",42,63.5,27.9,70.0,3.3
+Japan,Takefusa Kubo,Daichi Kamada,1.8,"{'value': 1, 'displayName': 'FirstHalf'}",42,68.1,29.8,64.0,43.8
+Japan,Daichi Kamada,Tsuyoshi Watanabe,3.76,"{'value': 1, 'displayName': 'FirstHalf'}",42,64.0,42.0,65.9,22.8
+Japan,Tsuyoshi Watanabe,Ritsu Doan,1.44,"{'value': 1, 'displayName': 'FirstHalf'}",42,67.0,19.2,74.7,2.8
+Japan,Ritsu Doan,Tsuyoshi Watanabe,0.0,"{'value': 1, 'displayName': 'FirstHalf'}",42,75.5,4.0,96.1,17.7
+Japan,Tsuyoshi Watanabe,Keito Nakamura,0.28,"{'value': 1, 'displayName': 'FirstHalf'}",42,96.1,17.7,86.9,66.7
+Japan,Ritsu Doan,Tsuyoshi Watanabe,3.81,"{'value': 1, 'displayName': 'FirstHalf'}",43,30.7,0.0,14.8,7.0
+Japan,Shogo Taniguchi,Kaishu Sano,1.42,"{'value': 1, 'displayName': 'FirstHalf'}",43,24.3,52.5,35.5,35.7
+Japan,Daichi Kamada,Takefusa Kubo,6.02,"{'value': 1, 'displayName': 'FirstHalf'}",43,48.1,57.3,56.4,39.6
+Japan,Kaishu Sano,Daichi Kamada,6.51,"{'value': 1, 'displayName': 'FirstHalf'}",44,53.9,42.6,55.7,65.2
+Japan,Daichi Kamada,Ayase Ueda,0.0,"{'value': 1, 'displayName': 'FirstHalf'}",44,60.1,60.4,92.3,32.4
+Netherlands,Virgil van Dijk,Bart Verbruggen,7.26,"{'value': 1, 'displayName': 'FirstHalf'}",44,3.8,55.6,7.9,38.8
+Netherlands,Bart Verbruggen,Virgil van Dijk,2.06,"{'value': 1, 'displayName': 'FirstHalf'}",44,13.6,43.3,22.6,77.4
+Netherlands,Virgil van Dijk,Micky van de Ven,0.92,"{'value': 1, 'displayName': 'FirstHalf'}",44,24.2,78.7,31.6,89.1
+Netherlands,Frenkie de Jong,Micky van de Ven,0.64,"{'value': 1, 'displayName': 'FirstHalf'}",44,57.7,74.2,59.9,94.6
+Netherlands,Micky van de Ven,Frenkie de Jong,7.84,"{'value': 1, 'displayName': 'FirstHalf'}",44,60.4,94.2,56.5,86.1
+Japan,Takefusa Kubo,Zion Suzuki,2.34,"{'value': 2, 'displayName': 'SecondHalf'}",45,49.8,50.2,24.3,49.6
+Netherlands,Frenkie de Jong,Micky van de Ven,1.8,"{'value': 1, 'displayName': 'FirstHalf'}",45,62.7,81.3,61.9,93.9
+Netherlands,Micky van de Ven,Cody Gakpo,3.32,"{'value': 1, 'displayName': 'FirstHalf'}",45,60.2,94.5,75.3,94.3
+Netherlands,Jan Paul van Hecke,Bart Verbruggen,4.62,"{'value': 2, 'displayName': 'SecondHalf'}",45,11.9,9.6,4.8,34.6
+Netherlands,Frenkie de Jong,Tijjani Reijnders,0.67,"{'value': 2, 'displayName': 'SecondHalf'}",45,35.6,34.0,41.7,39.3
+Netherlands,Tijjani Reijnders,Ryan Gravenberch,7.09,"{'value': 2, 'displayName': 'SecondHalf'}",45,41.4,39.9,48.1,29.1
+Netherlands,Ryan Gravenberch,Crysencio Summerville,7.39,"{'value': 2, 'displayName': 'SecondHalf'}",45,54.7,31.7,82.9,22.5
+Netherlands,Tijjani Reijnders,Micky van de Ven,0.0,"{'value': 2, 'displayName': 'SecondHalf'}",45,84.4,92.8,73.1,84.7
+Netherlands,Micky van de Ven,Frenkie de Jong,2.61,"{'value': 2, 'displayName': 'SecondHalf'}",45,73.1,84.7,68.6,68.2
+Netherlands,Frenkie de Jong,Jan Paul van Hecke,1.61,"{'value': 2, 'displayName': 'SecondHalf'}",45,67.2,66.0,64.0,34.8
+Japan,Tsuyoshi Watanabe,Takefusa Kubo,0.1,"{'value': 1, 'displayName': 'FirstHalf'}",45,22.0,0.0,39.6,2.8
+Netherlands,Jan Paul van Hecke,Ryan Gravenberch,0.7,"{'value': 2, 'displayName': 'SecondHalf'}",45,65.4,34.0,77.7,51.4
+Japan,Takefusa Kubo,Ayase Ueda,0.0,"{'value': 1, 'displayName': 'FirstHalf'}",45,39.5,2.8,46.6,16.0
+Netherlands,Frenkie de Jong,Tijjani Reijnders,0.42,"{'value': 1, 'displayName': 'FirstHalf'}",45,54.1,84.3,56.8,65.8
+Netherlands,Tijjani Reijnders,Crysencio Summerville,0.76,"{'value': 1, 'displayName': 'FirstHalf'}",45,56.5,66.1,60.9,48.0
+Netherlands,Ryan Gravenberch,Denzel Dumfries,0.1,"{'value': 2, 'displayName': 'SecondHalf'}",45,74.5,40.6,72.0,30.1
+Netherlands,Denzel Dumfries,Jan Paul van Hecke,0.0,"{'value': 2, 'displayName': 'SecondHalf'}",45,72.0,30.0,59.6,35.8
+Netherlands,Jan Paul van Hecke,Frenkie de Jong,0.0,"{'value': 2, 'displayName': 'SecondHalf'}",45,59.6,35.8,64.5,39.9
+Netherlands,Frenkie de Jong,Crysencio Summerville,3.11,"{'value': 2, 'displayName': 'SecondHalf'}",45,64.5,39.9,68.2,12.3
+Netherlands,Tijjani Reijnders,Ryan Gravenberch,0.0,"{'value': 1, 'displayName': 'FirstHalf'}",46,61.9,55.0,68.9,76.3
+Netherlands,Crysencio Summerville,Denzel Dumfries,0.2,"{'value': 2, 'displayName': 'SecondHalf'}",46,71.3,12.0,85.8,18.1
+Netherlands,Ryan Gravenberch,Cody Gakpo,7.38,"{'value': 1, 'displayName': 'FirstHalf'}",46,68.9,76.3,86.0,94.6
+Netherlands,Cody Gakpo,Ryan Gravenberch,4.2,"{'value': 1, 'displayName': 'FirstHalf'}",46,82.9,87.9,76.3,77.7
+Netherlands,Ryan Gravenberch,Micky van de Ven,0.28,"{'value': 1, 'displayName': 'FirstHalf'}",46,76.3,73.5,69.7,79.0
+Netherlands,Micky van de Ven,Donyell Malen,7.43,"{'value': 1, 'displayName': 'FirstHalf'}",46,69.5,79.2,81.3,87.1
+Netherlands,Virgil van Dijk,Frenkie de Jong,4.74,"{'value': 1, 'displayName': 'FirstHalf'}",46,65.1,62.5,63.6,47.4
+Netherlands,Jan Paul van Hecke,Virgil van Dijk,1.43,"{'value': 2, 'displayName': 'SecondHalf'}",46,39.1,21.9,45.7,55.2
+Netherlands,Crysencio Summerville,Virgil van Dijk,1.63,"{'value': 1, 'displayName': 'FirstHalf'}",46,73.7,34.0,64.2,59.1
+Netherlands,Virgil van Dijk,Cody Gakpo,5.05,"{'value': 1, 'displayName': 'FirstHalf'}",46,65.3,60.3,84.8,89.4
+Netherlands,Cody Gakpo,Micky van de Ven,0.58,"{'value': 1, 'displayName': 'FirstHalf'}",46,84.1,84.4,75.7,74.2
+Netherlands,Micky van de Ven,Virgil van Dijk,0.0,"{'value': 1, 'displayName': 'FirstHalf'}",46,75.4,74.7,67.6,61.9
+Netherlands,Virgil van Dijk,Frenkie de Jong,6.94,"{'value': 1, 'displayName': 'FirstHalf'}",46,67.6,61.9,69.0,43.9
+Netherlands,Jan Paul van Hecke,Ryan Gravenberch,0.4,"{'value': 2, 'displayName': 'SecondHalf'}",46,57.4,38.4,72.4,23.8
+Netherlands,Frenkie de Jong,Jan Paul van Hecke,2.22,"{'value': 1, 'displayName': 'FirstHalf'}",46,69.7,37.0,75.7,17.7
+Netherlands,Ryan Gravenberch,Crysencio Summerville,7.26,"{'value': 2, 'displayName': 'SecondHalf'}",46,72.8,23.8,77.5,7.2
+Netherlands,Crysencio Summerville,Ryan Gravenberch,2.33,"{'value': 2, 'displayName': 'SecondHalf'}",46,78.4,14.4,91.8,26.4
+Netherlands,Jan Paul van Hecke,Denzel Dumfries,3.51,"{'value': 1, 'displayName': 'FirstHalf'}",46,73.9,19.0,80.9,6.6
+Japan,Tsuyoshi Watanabe,Shogo Taniguchi,1.5,"{'value': 2, 'displayName': 'SecondHalf'}",47,34.1,20.1,31.0,48.3
+Japan,Shogo Taniguchi,Hiroki Ito,3.44,"{'value': 2, 'displayName': 'SecondHalf'}",47,31.9,49.5,35.6,73.5
+Japan,Zion Suzuki,Hiroki Ito,0.28,"{'value': 1, 'displayName': 'FirstHalf'}",47,14.3,46.5,19.9,85.9
+Netherlands,Denzel Dumfries,Crysencio Summerville,0.0,"{'value': 2, 'displayName': 'SecondHalf'}",48,29.5,0.0,43.2,14.4
+Japan,Hiroki Ito,Daichi Kamada,0.0,"{'value': 2, 'displayName': 'SecondHalf'}",48,49.3,100.0,45.1,94.9
+Japan,Daichi Kamada,Hiroki Ito,0.3,"{'value': 2, 'displayName': 'SecondHalf'}",48,45.1,94.9,52.3,98.2
+Netherlands,Bart Verbruggen,Jan Paul van Hecke,0.9,"{'value': 2, 'displayName': 'SecondHalf'}",48,3.1,36.7,13.5,29.7
+Netherlands,Frenkie de Jong,Ryan Gravenberch,4.31,"{'value': 2, 'displayName': 'SecondHalf'}",48,47.1,41.2,55.0,26.4
+Netherlands,Ryan Gravenberch,Frenkie de Jong,0.0,"{'value': 2, 'displayName': 'SecondHalf'}",48,58.1,23.4,52.4,34.6
+Netherlands,Frenkie de Jong,Virgil van Dijk,4.96,"{'value': 2, 'displayName': 'SecondHalf'}",48,52.4,34.6,58.2,64.8
+Netherlands,Frenkie de Jong,Ryan Gravenberch,4.16,"{'value': 2, 'displayName': 'SecondHalf'}",49,65.0,62.7,71.0,18.4
+Netherlands,Ryan Gravenberch,Virgil van Dijk,0.0,"{'value': 2, 'displayName': 'SecondHalf'}",49,74.4,16.0,91.2,58.7
+Japan,Takefusa Kubo,Zion Suzuki,0.32,"{'value': 2, 'displayName': 'SecondHalf'}",51,49.8,50.1,26.7,53.5
+Netherlands,Denzel Dumfries,Donyell Malen,1.41,"{'value': 2, 'displayName': 'SecondHalf'}",52,28.5,0.0,45.6,11.3
+Netherlands,Donyell Malen,Crysencio Summerville,3.02,"{'value': 2, 'displayName': 'SecondHalf'}",52,46.6,10.3,41.2,9.4
+Netherlands,Bart Verbruggen,Jan Paul van Hecke,6.3,"{'value': 2, 'displayName': 'SecondHalf'}",52,7.5,28.2,13.3,19.7
+Netherlands,Bart Verbruggen,Micky van de Ven,0.71,"{'value': 2, 'displayName': 'SecondHalf'}",52,17.7,51.0,26.3,90.1
+Netherlands,Micky van de Ven,Cody Gakpo,0.0,"{'value': 2, 'displayName': 'SecondHalf'}",52,27.0,90.0,43.1,94.2
+Netherlands,Micky van de Ven,Jan Paul van Hecke,4.34,"{'value': 2, 'displayName': 'SecondHalf'}",52,46.5,65.7,42.6,37.5
+Netherlands,Jan Paul van Hecke,Denzel Dumfries,4.87,"{'value': 2, 'displayName': 'SecondHalf'}",52,46.4,35.4,58.7,12.6
+Netherlands,Denzel Dumfries,Crysencio Summerville,6.65,"{'value': 2, 'displayName': 'SecondHalf'}",52,57.9,7.8,61.8,1.8
+Netherlands,Crysencio Summerville,Jan Paul van Hecke,2.19,"{'value': 2, 'displayName': 'SecondHalf'}",52,66.6,6.4,54.8,15.4
+Netherlands,Jan Paul van Hecke,Frenkie de Jong,4.88,"{'value': 2, 'displayName': 'SecondHalf'}",52,56.4,13.9,54.8,28.8
+Netherlands,Frenkie de Jong,Virgil van Dijk,2.52,"{'value': 2, 'displayName': 'SecondHalf'}",52,58.1,32.4,55.9,63.4
+Netherlands,Virgil van Dijk,Jan Paul van Hecke,6.24,"{'value': 2, 'displayName': 'SecondHalf'}",52,58.4,63.1,56.7,38.5
+Netherlands,Jan Paul van Hecke,Virgil van Dijk,1.71,"{'value': 2, 'displayName': 'SecondHalf'}",53,62.8,37.2,53.4,56.7
+Netherlands,Virgil van Dijk,Jan Paul van Hecke,1.2,"{'value': 2, 'displayName': 'SecondHalf'}",53,55.0,57.3,57.5,35.7
+Japan,Zion Suzuki,Shogo Taniguchi,5.68,"{'value': 2, 'displayName': 'SecondHalf'}",53,13.7,44.5,16.1,64.8
+Japan,Shogo Taniguchi,Daichi Kamada,0.51,"{'value': 2, 'displayName': 'SecondHalf'}",53,18.6,69.9,20.1,34.3
+Netherlands,Cody Gakpo,Ryan Gravenberch,0.58,"{'value': 2, 'displayName': 'SecondHalf'}",53,73.3,83.7,87.7,83.1
+Netherlands,Micky van de Ven,Virgil van Dijk,2.63,"{'value': 2, 'displayName': 'SecondHalf'}",53,86.4,100.0,63.8,83.7
+Netherlands,Frenkie de Jong,Crysencio Summerville,3.03,"{'value': 2, 'displayName': 'SecondHalf'}",54,67.0,41.5,70.0,8.2
+Netherlands,Crysencio Summerville,Denzel Dumfries,0.7,"{'value': 2, 'displayName': 'SecondHalf'}",54,69.6,5.2,55.2,22.2
+Netherlands,Denzel Dumfries,Jan Paul van Hecke,1.5,"{'value': 2, 'displayName': 'SecondHalf'}",54,55.2,22.9,53.6,45.0
+Netherlands,Jan Paul van Hecke,Virgil van Dijk,0.36,"{'value': 2, 'displayName': 'SecondHalf'}",54,53.6,46.5,47.5,67.5
+Netherlands,Micky van de Ven,Virgil van Dijk,0.0,"{'value': 2, 'displayName': 'SecondHalf'}",54,73.6,88.2,55.9,67.8
+Netherlands,Virgil van Dijk,Frenkie de Jong,1.0,"{'value': 2, 'displayName': 'SecondHalf'}",54,55.9,67.8,64.3,81.9
+Netherlands,Frenkie de Jong,Cody Gakpo,1.17,"{'value': 2, 'displayName': 'SecondHalf'}",54,64.9,81.1,72.4,97.8
+Netherlands,Cody Gakpo,Virgil van Dijk,3.7,"{'value': 2, 'displayName': 'SecondHalf'}",54,71.3,98.2,55.9,64.2
+Netherlands,Virgil van Dijk,Jan Paul van Hecke,0.92,"{'value': 2, 'displayName': 'SecondHalf'}",54,59.6,64.2,55.2,45.9
+Netherlands,Jan Paul van Hecke,Virgil van Dijk,0.0,"{'value': 2, 'displayName': 'SecondHalf'}",54,55.9,45.3,57.0,64.0
+Netherlands,Virgil van Dijk,Jan Paul van Hecke,2.6,"{'value': 2, 'displayName': 'SecondHalf'}",54,57.0,64.0,53.2,45.6
+Netherlands,Jan Paul van Hecke,Denzel Dumfries,7.39,"{'value': 2, 'displayName': 'SecondHalf'}",54,53.2,43.0,48.0,22.8
+Netherlands,Denzel Dumfries,Bart Verbruggen,0.76,"{'value': 2, 'displayName': 'SecondHalf'}",54,44.3,29.2,22.2,54.6
+Netherlands,Virgil van Dijk,Frenkie de Jong,6.31,"{'value': 2, 'displayName': 'SecondHalf'}",55,40.5,65.5,46.1,49.0
+Netherlands,Frenkie de Jong,Ryan Gravenberch,3.71,"{'value': 2, 'displayName': 'SecondHalf'}",55,45.7,42.7,50.4,8.2
+Netherlands,Ryan Gravenberch,Jan Paul van Hecke,7.66,"{'value': 2, 'displayName': 'SecondHalf'}",55,47.1,9.9,40.7,39.1
+Netherlands,Jan Paul van Hecke,Denzel Dumfries,4.57,"{'value': 2, 'displayName': 'SecondHalf'}",55,46.9,34.6,58.4,5.2
+Netherlands,Denzel Dumfries,Crysencio Summerville,4.31,"{'value': 2, 'displayName': 'SecondHalf'}",55,62.6,7.0,98.6,30.9
+Netherlands,Crysencio Summerville,Donyell Malen,1.08,"{'value': 2, 'displayName': 'SecondHalf'}",55,98.3,26.6,96.9,41.5
+Japan,Shogo Taniguchi,Zion Suzuki,4.53,"{'value': 2, 'displayName': 'SecondHalf'}",55,5.0,63.0,2.9,49.0
+Japan,Zion Suzuki,Kaishu Sano,0.94,"{'value': 2, 'displayName': 'SecondHalf'}",55,4.6,44.8,15.2,36.8
+Japan,Kaishu Sano,Zion Suzuki,4.9,"{'value': 2, 'displayName': 'SecondHalf'}",55,15.7,36.0,3.1,34.8
+Japan,Zion Suzuki,Takefusa Kubo,5.7,"{'value': 2, 'displayName': 'SecondHalf'}",55,3.0,29.9,28.2,28.6
+Netherlands,Ryan Gravenberch,Bart Verbruggen,0.82,"{'value': 2, 'displayName': 'SecondHalf'}",56,12.6,90.4,3.6,54.0
+Japan,Keito Nakamura,Hiroki Ito,0.0,"{'value': 2, 'displayName': 'SecondHalf'}",56,67.0,100.0,53.6,95.8
+Japan,Hiroki Ito,Kaishu Sano,0.0,"{'value': 2, 'displayName': 'SecondHalf'}",56,53.6,95.8,54.1,75.9
+Japan,Hiroki Ito,Keito Nakamura,0.3,"{'value': 2, 'displayName': 'SecondHalf'}",56,66.3,86.4,72.0,96.6
+Japan,Keito Nakamura,Takefusa Kubo,7.39,"{'value': 2, 'displayName': 'SecondHalf'}",56,72.3,96.6,96.6,81.0
+Japan,Takefusa Kubo,Keito Nakamura,7.5,"{'value': 2, 'displayName': 'SecondHalf'}",56,92.9,74.6,86.3,67.3
+Netherlands,Tijjani Reijnders,Bart Verbruggen,7.78,"{'value': 2, 'displayName': 'SecondHalf'}",57,50.1,49.8,28.8,48.9
+Netherlands,Bart Verbruggen,Denzel Dumfries,0.0,"{'value': 2, 'displayName': 'SecondHalf'}",58,29.9,41.2,69.3,15.6
+Netherlands,Crysencio Summerville,Ryan Gravenberch,0.45,"{'value': 2, 'displayName': 'SecondHalf'}",59,73.9,25.3,65.2,37.0
+Japan,Keito Nakamura,Daichi Kamada,2.0,"{'value': 2, 'displayName': 'SecondHalf'}",61,67.8,76.0,57.2,37.3
+Japan,Daichi Kamada,Keito Nakamura,1.8,"{'value': 2, 'displayName': 'SecondHalf'}",61,58.8,36.1,67.5,96.3
+Japan,Keito Nakamura,Ritsu Doan,1.3,"{'value': 2, 'displayName': 'SecondHalf'}",61,68.1,94.6,94.7,76.8
+Netherlands,Micky van de Ven,Virgil van Dijk,0.7,"{'value': 2, 'displayName': 'SecondHalf'}",62,63.7,100.0,42.4,85.3
+Netherlands,Jan Paul van Hecke,Virgil van Dijk,7.16,"{'value': 2, 'displayName': 'SecondHalf'}",62,47.7,55.3,53.4,76.8
+Netherlands,Ryan Gravenberch,Crysencio Summerville,4.02,"{'value': 2, 'displayName': 'SecondHalf'}",63,76.8,36.1,83.7,26.2
+Japan,Takefusa Kubo,Zion Suzuki,1.06,"{'value': 2, 'displayName': 'SecondHalf'}",64,49.8,50.1,24.4,60.0
+Netherlands,Denzel Dumfries,Bart Verbruggen,0.0,"{'value': 2, 'displayName': 'SecondHalf'}",64,32.0,5.2,19.1,42.4
+Netherlands,Bart Verbruggen,Virgil van Dijk,0.0,"{'value': 2, 'displayName': 'SecondHalf'}",64,19.1,42.4,22.8,46.3
+Netherlands,Virgil van Dijk,Frenkie de Jong,7.52,"{'value': 2, 'displayName': 'SecondHalf'}",64,22.8,46.3,30.2,67.9
+Netherlands,Frenkie de Jong,Virgil van Dijk,6.03,"{'value': 2, 'displayName': 'SecondHalf'}",64,37.1,64.9,40.2,44.1
+Netherlands,Virgil van Dijk,Denzel Dumfries,1.79,"{'value': 2, 'displayName': 'SecondHalf'}",64,46.2,44.7,45.5,13.6
+Netherlands,Denzel Dumfries,Jan Paul van Hecke,6.96,"{'value': 2, 'displayName': 'SecondHalf'}",64,46.3,12.0,36.6,23.1
+Netherlands,Jan Paul van Hecke,Bart Verbruggen,0.45,"{'value': 2, 'displayName': 'SecondHalf'}",64,30.7,26.8,18.9,53.5
+Netherlands,Bart Verbruggen,Virgil van Dijk,0.81,"{'value': 2, 'displayName': 'SecondHalf'}",64,19.1,53.1,28.7,68.5
+Netherlands,Jan Paul van Hecke,Ryan Gravenberch,5.04,"{'value': 2, 'displayName': 'SecondHalf'}",65,40.5,27.0,57.3,34.9
+Netherlands,Ryan Gravenberch,Donyell Malen,6.87,"{'value': 2, 'displayName': 'SecondHalf'}",65,53.4,31.7,59.5,37.8
+Japan,Tsuyoshi Watanabe,Shogo Taniguchi,5.55,"{'value': 2, 'displayName': 'SecondHalf'}",70,25.5,26.8,25.4,48.9
+Japan,Shogo Taniguchi,Hiroki Ito,4.91,"{'value': 2, 'displayName': 'SecondHalf'}",70,28.5,53.5,30.8,77.2
+Japan,Hiroki Ito,Shogo Taniguchi,0.1,"{'value': 2, 'displayName': 'SecondHalf'}",70,34.9,74.5,31.3,54.6
+Japan,Shogo Taniguchi,Hiroki Ito,3.42,"{'value': 2, 'displayName': 'SecondHalf'}",70,31.4,54.6,34.9,78.4
+Japan,Daichi Kamada,Ritsu Doan,0.0,"{'value': 2, 'displayName': 'SecondHalf'}",70,28.4,42.1,31.7,3.3
+Japan,Tsuyoshi Watanabe,Ritsu Doan,0.3,"{'value': 2, 'displayName': 'SecondHalf'}",71,29.7,28.8,40.9,9.3
+Netherlands,Ryan Gravenberch,Micky van de Ven,0.81,"{'value': 2, 'displayName': 'SecondHalf'}",71,40.4,67.6,39.9,87.7
+Netherlands,Micky van de Ven,Frenkie de Jong,5.51,"{'value': 2, 'displayName': 'SecondHalf'}",72,39.8,88.5,37.2,71.4
+Japan,Zion Suzuki,Shogo Taniguchi,6.85,"{'value': 2, 'displayName': 'SecondHalf'}",72,14.2,50.2,16.3,55.3
+Japan,Daichi Kamada,Shogo Taniguchi,0.0,"{'value': 2, 'displayName': 'SecondHalf'}",73,48.0,60.6,44.3,43.9
+Japan,Shogo Taniguchi,Daichi Kamada,3.72,"{'value': 2, 'displayName': 'SecondHalf'}",73,44.3,43.9,48.7,60.3
+Japan,Daichi Kamada,Hiroki Ito,0.0,"{'value': 2, 'displayName': 'SecondHalf'}",73,52.1,61.8,58.1,95.1
+Japan,Hiroki Ito,Daichi Kamada,3.7,"{'value': 2, 'displayName': 'SecondHalf'}",73,58.1,95.1,52.0,73.3
+Japan,Shogo Taniguchi,Ritsu Doan,0.0,"{'value': 2, 'displayName': 'SecondHalf'}",73,53.6,32.4,64.7,3.6
+Japan,Ritsu Doan,Tsuyoshi Watanabe,0.0,"{'value': 2, 'displayName': 'SecondHalf'}",73,64.7,3.6,73.0,4.0
+Japan,Ritsu Doan,Tsuyoshi Watanabe,5.58,"{'value': 2, 'displayName': 'SecondHalf'}",73,73.5,14.5,93.7,23.5
+Netherlands,Bart Verbruggen,Jan Paul van Hecke,3.98,"{'value': 2, 'displayName': 'SecondHalf'}",75,1.2,58.2,13.7,21.1
+Netherlands,Jan Paul van Hecke,Bart Verbruggen,2.27,"{'value': 2, 'displayName': 'SecondHalf'}",75,17.3,22.8,3.0,41.5
+Netherlands,Bart Verbruggen,Frenkie de Jong,1.51,"{'value': 2, 'displayName': 'SecondHalf'}",75,4.5,43.2,25.0,44.2
+Netherlands,Frenkie de Jong,Jan Paul van Hecke,1.02,"{'value': 2, 'displayName': 'SecondHalf'}",75,24.8,42.7,28.1,9.6
+Netherlands,Jan Paul van Hecke,Ryan Gravenberch,4.63,"{'value': 2, 'displayName': 'SecondHalf'}",75,29.1,9.4,44.2,23.7
+Japan,Keito Nakamura,Hiroki Ito,0.0,"{'value': 2, 'displayName': 'SecondHalf'}",76,64.1,83.4,59.3,86.8
+Japan,Daichi Kamada,Shogo Taniguchi,1.34,"{'value': 2, 'displayName': 'SecondHalf'}",76,58.6,76.9,52.0,60.1
+Japan,Shogo Taniguchi,Daichi Kamada,0.72,"{'value': 2, 'displayName': 'SecondHalf'}",76,52.8,57.7,58.6,74.2
+Japan,Daichi Kamada,Hiroki Ito,1.84,"{'value': 2, 'displayName': 'SecondHalf'}",76,59.0,74.8,67.4,96.1
+Japan,Daichi Kamada,Shogo Taniguchi,1.55,"{'value': 2, 'displayName': 'SecondHalf'}",76,65.3,73.8,62.3,55.9
+Japan,Hiroki Ito,Keito Nakamura,3.5,"{'value': 2, 'displayName': 'SecondHalf'}",77,85.2,100.0,71.7,97.2
+Japan,Keito Nakamura,Shogo Taniguchi,4.72,"{'value': 2, 'displayName': 'SecondHalf'}",77,68.9,95.1,53.3,63.6
+Japan,Keito Nakamura,Hiroki Ito,0.0,"{'value': 2, 'displayName': 'SecondHalf'}",77,85.0,93.3,77.7,92.2
+Japan,Shogo Taniguchi,Hiroki Ito,0.0,"{'value': 2, 'displayName': 'SecondHalf'}",78,64.9,38.7,51.3,73.2
+Japan,Hiroki Ito,Zion Suzuki,3.0,"{'value': 2, 'displayName': 'SecondHalf'}",78,51.3,73.2,32.0,44.8
+Japan,Zion Suzuki,Hiroki Ito,0.0,"{'value': 2, 'displayName': 'SecondHalf'}",78,33.3,42.1,35.9,84.9
+Japan,Hiroki Ito,Keito Nakamura,0.86,"{'value': 2, 'displayName': 'SecondHalf'}",78,35.9,84.9,48.8,97.5
+Japan,Keito Nakamura,Hiroki Ito,3.88,"{'value': 2, 'displayName': 'SecondHalf'}",78,48.1,97.0,37.6,95.4
+Japan,Hiroki Ito,Shogo Taniguchi,3.35,"{'value': 2, 'displayName': 'SecondHalf'}",78,38.4,91.6,34.0,54.6
+Netherlands,Ryan Gravenberch,Denzel Dumfries,0.22,"{'value': 2, 'displayName': 'SecondHalf'}",78,37.4,47.2,24.6,26.4
+Netherlands,Denzel Dumfries,Bart Verbruggen,4.8,"{'value': 2, 'displayName': 'SecondHalf'}",78,25.6,24.1,2.8,45.4
+Japan,Hiroki Ito,Daichi Kamada,0.1,"{'value': 2, 'displayName': 'SecondHalf'}",78,45.0,95.8,54.1,95.1
+Japan,Daichi Kamada,Shogo Taniguchi,2.32,"{'value': 2, 'displayName': 'SecondHalf'}",78,53.1,75.0,47.3,45.9
+Netherlands,Frenkie de Jong,Cody Gakpo,6.3,"{'value': 2, 'displayName': 'SecondHalf'}",79,31.8,81.6,41.6,97.2
+Japan,Kaishu Sano,Zion Suzuki,0.0,"{'value': 2, 'displayName': 'SecondHalf'}",79,30.7,14.2,19.1,40.2
+Japan,Zion Suzuki,Hiroki Ito,3.47,"{'value': 2, 'displayName': 'SecondHalf'}",79,19.1,40.2,40.5,73.6
+Japan,Hiroki Ito,Keito Nakamura,7.0,"{'value': 2, 'displayName': 'SecondHalf'}",79,42.8,76.2,63.4,97.3
+Japan,Keito Nakamura,Daichi Kamada,3.96,"{'value': 2, 'displayName': 'SecondHalf'}",79,67.0,91.3,62.4,79.0
+Japan,Daichi Kamada,Keito Nakamura,0.0,"{'value': 2, 'displayName': 'SecondHalf'}",79,63.8,75.3,66.5,79.2
+Japan,Keito Nakamura,Daichi Kamada,4.61,"{'value': 2, 'displayName': 'SecondHalf'}",79,66.5,79.2,61.0,74.4
+Japan,Shogo Taniguchi,Keito Nakamura,0.0,"{'value': 2, 'displayName': 'SecondHalf'}",81,29.5,61.8,34.8,80.7
+Japan,Hiroki Ito,Shogo Taniguchi,6.98,"{'value': 2, 'displayName': 'SecondHalf'}",81,34.7,82.5,31.2,61.8
+Japan,Shogo Taniguchi,Ayase Ueda,3.29,"{'value': 2, 'displayName': 'SecondHalf'}",81,34.4,55.6,52.8,56.4
+Japan,Hiroki Ito,Shogo Taniguchi,1.94,"{'value': 2, 'displayName': 'SecondHalf'}",81,58.1,94.5,47.6,59.5
+Netherlands,Virgil van Dijk,Frenkie de Jong,2.9,"{'value': 2, 'displayName': 'SecondHalf'}",81,30.2,68.5,37.0,73.3
+Netherlands,Jan Paul van Hecke,Virgil van Dijk,1.65,"{'value': 2, 'displayName': 'SecondHalf'}",84,31.9,32.1,28.2,54.6
+Netherlands,Virgil van Dijk,Jan Paul van Hecke,0.63,"{'value': 2, 'displayName': 'SecondHalf'}",84,18.2,48.0,19.8,13.5
+Japan,Kaishu Sano,Shogo Taniguchi,0.0,"{'value': 2, 'displayName': 'SecondHalf'}",85,62.9,35.5,54.3,52.9
+Japan,Shogo Taniguchi,Daichi Kamada,0.0,"{'value': 2, 'displayName': 'SecondHalf'}",85,54.3,52.9,61.5,74.1
+Japan,Daichi Kamada,Hiroki Ito,4.5,"{'value': 2, 'displayName': 'SecondHalf'}",85,61.5,74.1,67.6,86.2
+Japan,Hiroki Ito,Keito Nakamura,0.36,"{'value': 2, 'displayName': 'SecondHalf'}",85,73.9,74.8,88.5,78.1
+Japan,Daichi Kamada,Shogo Taniguchi,5.33,"{'value': 2, 'displayName': 'SecondHalf'}",85,71.8,52.6,59.0,56.4
+Japan,Shogo Taniguchi,Daichi Kamada,0.2,"{'value': 2, 'displayName': 'SecondHalf'}",85,53.7,55.8,61.2,48.6
+Japan,Daichi Kamada,Shogo Taniguchi,7.53,"{'value': 2, 'displayName': 'SecondHalf'}",85,61.2,48.4,46.6,54.6
+Japan,Shogo Taniguchi,Kaishu Sano,5.82,"{'value': 2, 'displayName': 'SecondHalf'}",85,47.3,47.1,55.7,15.1
+Japan,Keito Nakamura,Kaishu Sano,6.81,"{'value': 2, 'displayName': 'SecondHalf'}",86,65.1,58.5,65.6,77.8
+Japan,Kaishu Sano,Hiroki Ito,0.4,"{'value': 2, 'displayName': 'SecondHalf'}",86,70.8,82.2,72.8,88.6
+Japan,Hiroki Ito,Keito Nakamura,1.63,"{'value': 2, 'displayName': 'SecondHalf'}",86,72.4,88.6,67.1,73.0
+Japan,Kaishu Sano,Keito Nakamura,1.64,"{'value': 2, 'displayName': 'SecondHalf'}",87,51.6,46.9,53.5,82.9
+Japan,Shogo Taniguchi,Daichi Kamada,0.2,"{'value': 2, 'displayName': 'SecondHalf'}",89,36.3,55.9,40.4,91.9
+Japan,Daichi Kamada,Hiroki Ito,2.31,"{'value': 2, 'displayName': 'SecondHalf'}",89,40.4,92.1,30.4,86.5
+Japan,Hiroki Ito,Shogo Taniguchi,4.83,"{'value': 2, 'displayName': 'SecondHalf'}",89,29.7,84.3,24.7,50.2
+Japan,Shogo Taniguchi,Hiroki Ito,0.0,"{'value': 2, 'displayName': 'SecondHalf'}",90,26.9,45.9,33.1,88.6
+Japan,Hiroki Ito,Daichi Kamada,4.13,"{'value': 2, 'displayName': 'SecondHalf'}",90,33.1,88.6,52.5,96.6
+Netherlands,Jan Paul van Hecke,Bart Verbruggen,2.85,"{'value': 2, 'displayName': 'SecondHalf'}",90,22.3,24.7,7.8,50.7
+Japan,Daichi Kamada,Zion Suzuki,0.1,"{'value': 2, 'displayName': 'SecondHalf'}",91,47.2,45.7,17.9,49.9
+Japan,Zion Suzuki,Hiroki Ito,0.2,"{'value': 2, 'displayName': 'SecondHalf'}",91,18.0,49.9,29.3,91.2
+Japan,Hiroki Ito,Keito Nakamura,0.7,"{'value': 2, 'displayName': 'SecondHalf'}",91,29.5,91.2,41.7,97.0
+Japan,Keito Nakamura,Hiroki Ito,1.44,"{'value': 2, 'displayName': 'SecondHalf'}",91,41.7,96.3,32.8,92.4
+Japan,Hiroki Ito,Shogo Taniguchi,0.0,"{'value': 2, 'displayName': 'SecondHalf'}",91,32.0,91.2,26.9,56.8
+Japan,Shogo Taniguchi,Daichi Kamada,5.34,"{'value': 2, 'displayName': 'SecondHalf'}",91,26.9,56.8,30.4,66.4
+Netherlands,Denzel Dumfries,Jan Paul van Hecke,7.63,"{'value': 2, 'displayName': 'SecondHalf'}",91,54.7,13.9,49.5,31.8
+Netherlands,Jan Paul van Hecke,Virgil van Dijk,0.0,"{'value': 2, 'displayName': 'SecondHalf'}",91,53.8,38.1,54.1,55.8
+Netherlands,Frenkie de Jong,Denzel Dumfries,2.32,"{'value': 2, 'displayName': 'SecondHalf'}",92,66.5,38.4,72.2,11.7
+Netherlands,Denzel Dumfries,Frenkie de Jong,7.92,"{'value': 2, 'displayName': 'SecondHalf'}",92,71.9,9.4,64.2,24.7
+Netherlands,Frenkie de Jong,Denzel Dumfries,2.81,"{'value': 2, 'displayName': 'SecondHalf'}",92,72.0,26.1,77.3,5.8
+Netherlands,Denzel Dumfries,Jan Paul van Hecke,2.83,"{'value': 2, 'displayName': 'SecondHalf'}",93,49.3,0.0,41.0,30.3
+Netherlands,Jan Paul van Hecke,Virgil van Dijk,0.72,"{'value': 2, 'displayName': 'SecondHalf'}",93,43.8,30.7,47.2,60.0
+Netherlands,Virgil van Dijk,Jan Paul van Hecke,3.75,"{'value': 2, 'displayName': 'SecondHalf'}",94,40.8,72.6,39.3,34.9
+Netherlands,Frenkie de Jong,Virgil van Dijk,1.49,"{'value': 2, 'displayName': 'SecondHalf'}",94,52.3,33.9,51.5,66.6
+Netherlands,Virgil van Dijk,Jan Paul van Hecke,0.0,"{'value': 2, 'displayName': 'SecondHalf'}",94,56.3,52.0,55.0,35.1
+Netherlands,Jan Paul van Hecke,Virgil van Dijk,0.94,"{'value': 2, 'displayName': 'SecondHalf'}",94,55.0,35.1,55.1,52.3
+Netherlands,Virgil van Dijk,Denzel Dumfries,5.77,"{'value': 2, 'displayName': 'SecondHalf'}",94,58.0,60.7,73.0,8.8
+Netherlands,Frenkie de Jong,Bart Verbruggen,0.0,"{'value': 2, 'displayName': 'SecondHalf'}",95,63.4,3.1,39.9,31.6
+Netherlands,Bart Verbruggen,Virgil van Dijk,1.32,"{'value': 2, 'displayName': 'SecondHalf'}",95,39.9,31.6,48.9,37.3
+Netherlands,Virgil van Dijk,Frenkie de Jong,2.42,"{'value': 2, 'displayName': 'SecondHalf'}",95,48.7,36.0,60.2,18.3
+Japan,Daichi Kamada,Kaishu Sano,0.1,"{'value': 2, 'displayName': 'SecondHalf'}",95,28.8,76.5,21.3,68.7
+Japan,Hiroki Ito,Daichi Kamada,1.61,"{'value': 2, 'displayName': 'SecondHalf'}",95,31.4,87.7,37.5,75.9

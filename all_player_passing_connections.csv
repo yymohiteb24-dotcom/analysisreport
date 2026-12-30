@@ -1,0 +1,200 @@
+team,passer,receiver,passes
+Japan,Ayase Ueda,Daichi Kamada,1
+Japan,Ayase Ueda,Ritsu Doan,1
+Japan,Daichi Kamada,Ayase Ueda,1
+Japan,Daichi Kamada,Hiroki Ito,12
+Japan,Daichi Kamada,Junya Ito,1
+Japan,Daichi Kamada,Kaishu Sano,3
+Japan,Daichi Kamada,Keito Nakamura,4
+Japan,Daichi Kamada,Ritsu Doan,1
+Japan,Daichi Kamada,Shogo Taniguchi,13
+Japan,Daichi Kamada,Takefusa Kubo,2
+Japan,Daichi Kamada,Tsuyoshi Watanabe,1
+Japan,Daichi Kamada,Zion Suzuki,1
+Japan,Daizen Maeda,Daichi Kamada,1
+Japan,Daizen Maeda,Hiroki Ito,1
+Japan,Daizen Maeda,Keito Nakamura,1
+Japan,Hiroki Ito,Daichi Kamada,7
+Japan,Hiroki Ito,Daizen Maeda,2
+Japan,Hiroki Ito,Kaishu Sano,1
+Japan,Hiroki Ito,Keito Nakamura,13
+Japan,Hiroki Ito,Shogo Taniguchi,7
+Japan,Hiroki Ito,Zion Suzuki,1
+Japan,Junya Ito,Ayase Ueda,1
+Japan,Junya Ito,Daichi Kamada,1
+Japan,Junya Ito,Hiroki Ito,1
+Japan,Junya Ito,Kaishu Sano,1
+Japan,Junya Ito,Keito Nakamura,1
+Japan,Junya Ito,Koki Ogawa,1
+Japan,Junya Ito,Takehiro Tomiyasu,2
+Japan,Junya Ito,Yukinari Sugawara,3
+Japan,Kaishu Sano,Ayase Ueda,1
+Japan,Kaishu Sano,Daichi Kamada,4
+Japan,Kaishu Sano,Daizen Maeda,1
+Japan,Kaishu Sano,Hiroki Ito,2
+Japan,Kaishu Sano,Junya Ito,1
+Japan,Kaishu Sano,Keito Nakamura,1
+Japan,Kaishu Sano,Ritsu Doan,1
+Japan,Kaishu Sano,Shogo Taniguchi,2
+Japan,Kaishu Sano,Takehiro Tomiyasu,2
+Japan,Kaishu Sano,Tsuyoshi Watanabe,3
+Japan,Kaishu Sano,Zion Suzuki,2
+Japan,Keito Nakamura,Ayase Ueda,1
+Japan,Keito Nakamura,Daichi Kamada,7
+Japan,Keito Nakamura,Hiroki Ito,9
+Japan,Keito Nakamura,Junya Ito,1
+Japan,Keito Nakamura,Kaishu Sano,1
+Japan,Keito Nakamura,Ritsu Doan,1
+Japan,Keito Nakamura,Shogo Taniguchi,1
+Japan,Keito Nakamura,Takefusa Kubo,2
+Japan,Keito Nakamura,Yukinari Sugawara,1
+Japan,Kento Shiogai,Junya Ito,1
+Japan,Ritsu Doan,Ayase Ueda,1
+Japan,Ritsu Doan,Daizen Maeda,1
+Japan,Ritsu Doan,Kaishu Sano,1
+Japan,Ritsu Doan,Shogo Taniguchi,1
+Japan,Ritsu Doan,Takefusa Kubo,1
+Japan,Ritsu Doan,Tsuyoshi Watanabe,8
+Japan,Shogo Taniguchi,Ayase Ueda,1
+Japan,Shogo Taniguchi,Daichi Kamada,10
+Japan,Shogo Taniguchi,Hiroki Ito,6
+Japan,Shogo Taniguchi,Junya Ito,3
+Japan,Shogo Taniguchi,Kaishu Sano,3
+Japan,Shogo Taniguchi,Keito Nakamura,2
+Japan,Shogo Taniguchi,Ritsu Doan,5
+Japan,Shogo Taniguchi,Takehiro Tomiyasu,6
+Japan,Shogo Taniguchi,Tsuyoshi Watanabe,2
+Japan,Shogo Taniguchi,Zion Suzuki,7
+Japan,Takefusa Kubo,Ayase Ueda,1
+Japan,Takefusa Kubo,Daichi Kamada,1
+Japan,Takefusa Kubo,Keito Nakamura,1
+Japan,Takefusa Kubo,Ritsu Doan,2
+Japan,Takefusa Kubo,Shogo Taniguchi,1
+Japan,Takefusa Kubo,Zion Suzuki,3
+Japan,Takehiro Tomiyasu,Daichi Kamada,2
+Japan,Takehiro Tomiyasu,Hiroki Ito,1
+Japan,Takehiro Tomiyasu,Junya Ito,2
+Japan,Takehiro Tomiyasu,Kaishu Sano,1
+Japan,Takehiro Tomiyasu,Shogo Taniguchi,3
+Japan,Takehiro Tomiyasu,Yukinari Sugawara,4
+Japan,Tsuyoshi Watanabe,Ayase Ueda,2
+Japan,Tsuyoshi Watanabe,Daichi Kamada,1
+Japan,Tsuyoshi Watanabe,Kaishu Sano,3
+Japan,Tsuyoshi Watanabe,Keito Nakamura,1
+Japan,Tsuyoshi Watanabe,Ritsu Doan,3
+Japan,Tsuyoshi Watanabe,Shogo Taniguchi,3
+Japan,Tsuyoshi Watanabe,Takefusa Kubo,1
+Japan,Tsuyoshi Watanabe,Zion Suzuki,1
+Japan,Yukinari Sugawara,Junya Ito,4
+Japan,Yukinari Sugawara,Kaishu Sano,2
+Japan,Yukinari Sugawara,Kento Shiogai,1
+Japan,Yukinari Sugawara,Koki Ogawa,1
+Japan,Yukinari Sugawara,Takehiro Tomiyasu,5
+Japan,Zion Suzuki,Daichi Kamada,1
+Japan,Zion Suzuki,Hiroki Ito,4
+Japan,Zion Suzuki,Kaishu Sano,2
+Japan,Zion Suzuki,Ritsu Doan,1
+Japan,Zion Suzuki,Shogo Taniguchi,3
+Japan,Zion Suzuki,Takefusa Kubo,1
+Japan,Zion Suzuki,Tsuyoshi Watanabe,1
+Japan,Zion Suzuki,Yukinari Sugawara,1
+Netherlands,Bart Verbruggen,Cody Gakpo,1
+Netherlands,Bart Verbruggen,Denzel Dumfries,1
+Netherlands,Bart Verbruggen,Frenkie de Jong,1
+Netherlands,Bart Verbruggen,Jan Paul van Hecke,4
+Netherlands,Bart Verbruggen,Micky van de Ven,1
+Netherlands,Bart Verbruggen,Virgil van Dijk,7
+Netherlands,Cody Gakpo,Denzel Dumfries,1
+Netherlands,Cody Gakpo,Donyell Malen,1
+Netherlands,Cody Gakpo,Frenkie de Jong,2
+Netherlands,Cody Gakpo,Micky van de Ven,8
+Netherlands,Cody Gakpo,Quinten Timber,1
+Netherlands,Cody Gakpo,Ryan Gravenberch,2
+Netherlands,Cody Gakpo,Tijjani Reijnders,1
+Netherlands,Cody Gakpo,Virgil van Dijk,4
+Netherlands,Crysencio Summerville,Cody Gakpo,1
+Netherlands,Crysencio Summerville,Denzel Dumfries,7
+Netherlands,Crysencio Summerville,Donyell Malen,1
+Netherlands,Crysencio Summerville,Jan Paul van Hecke,12
+Netherlands,Crysencio Summerville,Ryan Gravenberch,2
+Netherlands,Crysencio Summerville,Virgil van Dijk,1
+Netherlands,Denzel Dumfries,Bart Verbruggen,3
+Netherlands,Denzel Dumfries,Crysencio Summerville,9
+Netherlands,Denzel Dumfries,Donyell Malen,2
+Netherlands,Denzel Dumfries,Frenkie de Jong,1
+Netherlands,Denzel Dumfries,Jan Paul van Hecke,14
+Netherlands,Denzel Dumfries,Quinten Timber,1
+Netherlands,Denzel Dumfries,Ryan Gravenberch,1
+Netherlands,Denzel Dumfries,Teun Koopmeiners,1
+Netherlands,Donyell Malen,Crysencio Summerville,2
+Netherlands,Donyell Malen,Frenkie de Jong,1
+Netherlands,Frenkie de Jong,Bart Verbruggen,1
+Netherlands,Frenkie de Jong,Cody Gakpo,2
+Netherlands,Frenkie de Jong,Crysencio Summerville,5
+Netherlands,Frenkie de Jong,Denzel Dumfries,5
+Netherlands,Frenkie de Jong,Jan Paul van Hecke,15
+Netherlands,Frenkie de Jong,Memphis Depay,4
+Netherlands,Frenkie de Jong,Micky van de Ven,7
+Netherlands,Frenkie de Jong,Nathan Aké,1
+Netherlands,Frenkie de Jong,Quinten Timber,1
+Netherlands,Frenkie de Jong,Ryan Gravenberch,4
+Netherlands,Frenkie de Jong,Tijjani Reijnders,4
+Netherlands,Frenkie de Jong,Virgil van Dijk,9
+Netherlands,Jan Paul van Hecke,Bart Verbruggen,6
+Netherlands,Jan Paul van Hecke,Crysencio Summerville,6
+Netherlands,Jan Paul van Hecke,Denzel Dumfries,9
+Netherlands,Jan Paul van Hecke,Frenkie de Jong,7
+Netherlands,Jan Paul van Hecke,Micky van de Ven,1
+Netherlands,Jan Paul van Hecke,Ryan Gravenberch,6
+Netherlands,Jan Paul van Hecke,Tijjani Reijnders,6
+Netherlands,Jan Paul van Hecke,Virgil van Dijk,31
+Netherlands,Memphis Depay,Bart Verbruggen,1
+Netherlands,Memphis Depay,Cody Gakpo,1
+Netherlands,Memphis Depay,Frenkie de Jong,2
+Netherlands,Memphis Depay,Quinten Timber,2
+Netherlands,Micky van de Ven,Bart Verbruggen,1
+Netherlands,Micky van de Ven,Cody Gakpo,9
+Netherlands,Micky van de Ven,Donyell Malen,1
+Netherlands,Micky van de Ven,Frenkie de Jong,5
+Netherlands,Micky van de Ven,Jan Paul van Hecke,2
+Netherlands,Micky van de Ven,Memphis Depay,1
+Netherlands,Micky van de Ven,Nathan Aké,1
+Netherlands,Micky van de Ven,Tijjani Reijnders,2
+Netherlands,Micky van de Ven,Virgil van Dijk,18
+Netherlands,Nathan Aké,Micky van de Ven,1
+Netherlands,Nathan Aké,Virgil van Dijk,4
+Netherlands,Quinten Timber,Denzel Dumfries,1
+Netherlands,Quinten Timber,Frenkie de Jong,1
+Netherlands,Quinten Timber,Micky van de Ven,1
+Netherlands,Quinten Timber,Teun Koopmeiners,1
+Netherlands,Ryan Gravenberch,Bart Verbruggen,1
+Netherlands,Ryan Gravenberch,Cody Gakpo,1
+Netherlands,Ryan Gravenberch,Crysencio Summerville,4
+Netherlands,Ryan Gravenberch,Denzel Dumfries,2
+Netherlands,Ryan Gravenberch,Donyell Malen,3
+Netherlands,Ryan Gravenberch,Frenkie de Jong,1
+Netherlands,Ryan Gravenberch,Jan Paul van Hecke,4
+Netherlands,Ryan Gravenberch,Memphis Depay,1
+Netherlands,Ryan Gravenberch,Micky van de Ven,2
+Netherlands,Ryan Gravenberch,Virgil van Dijk,2
+Netherlands,Teun Koopmeiners,Quinten Timber,1
+Netherlands,Tijjani Reijnders,Bart Verbruggen,2
+Netherlands,Tijjani Reijnders,Cody Gakpo,1
+Netherlands,Tijjani Reijnders,Crysencio Summerville,1
+Netherlands,Tijjani Reijnders,Denzel Dumfries,2
+Netherlands,Tijjani Reijnders,Donyell Malen,1
+Netherlands,Tijjani Reijnders,Frenkie de Jong,3
+Netherlands,Tijjani Reijnders,Jan Paul van Hecke,2
+Netherlands,Tijjani Reijnders,Micky van de Ven,5
+Netherlands,Tijjani Reijnders,Ryan Gravenberch,3
+Netherlands,Tijjani Reijnders,Virgil van Dijk,1
+Netherlands,Virgil van Dijk,Bart Verbruggen,6
+Netherlands,Virgil van Dijk,Cody Gakpo,5
+Netherlands,Virgil van Dijk,Crysencio Summerville,2
+Netherlands,Virgil van Dijk,Denzel Dumfries,6
+Netherlands,Virgil van Dijk,Frenkie de Jong,16
+Netherlands,Virgil van Dijk,Jan Paul van Hecke,16
+Netherlands,Virgil van Dijk,Micky van de Ven,10
+Netherlands,Virgil van Dijk,Nathan Aké,6
+Netherlands,Virgil van Dijk,Ryan Gravenberch,1
+Netherlands,Virgil van Dijk,Tijjani Reijnders,3
